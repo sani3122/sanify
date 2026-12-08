@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Millwall vs Sheffield United" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_millwall_vs_sheffield_united_live.png" group-title="FOOTBALL||🔴LIVE NOW", Millwall vs Sheffield United
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportsplus.m3u8
 #EXTINF:-1 tvg-name="Aston Villa vs Paris St Germain - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aston_villa_vs_paris_st_germain_live.png" group-title="FOOTBALL||🔴LIVE NOW", Aston Villa vs Paris St Germain - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
 #EXTINF:-1 tvg-name="Aston Villa vs Paris St Germain - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aston_villa_vs_paris_st_germain_live.png" group-title="FOOTBALL||🔴LIVE NOW", Aston Villa vs Paris St Germain - Stream 2
