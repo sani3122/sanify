@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Villarreal vs Sabah - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_villarreal_vs_sabah_live.png" group-title="FOOTBALL||🔴LIVE NOW", Villarreal vs Sabah - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
-#EXTINF:-1 tvg-name="Villarreal vs Sabah - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_villarreal_vs_sabah_live.png" group-title="FOOTBALL||🔴LIVE NOW", Villarreal vs Sabah - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports4.m3u8
-#EXTINF:-1 tvg-name="Villarreal vs Sabah - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_villarreal_vs_sabah_live.png" group-title="FOOTBALL||🔴LIVE NOW", Villarreal vs Sabah - Stream 3
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
-#EXTINF:-1 tvg-name="Viking vs Feyenoord - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_viking_vs_feyenoord_live.png" group-title="FOOTBALL||🔴LIVE NOW", Viking vs Feyenoord - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
-#EXTINF:-1 tvg-name="Viking vs Feyenoord - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_viking_vs_feyenoord_live.png" group-title="FOOTBALL||🔴LIVE NOW", Viking vs Feyenoord - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports4.m3u8
-#EXTINF:-1 tvg-name="Viking vs Feyenoord - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_viking_vs_feyenoord_live.png" group-title="FOOTBALL||🔴LIVE NOW", Viking vs Feyenoord - Stream 3
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos1.m3u8
 #EXTINF:-1 tvg-name="Al Ahli vs Shabab Al Ahli" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_ahli_vs_shabab_al_ahli_live.png" group-title="FOOTBALL||🔴LIVE NOW", Al Ahli vs Shabab Al Ahli
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
 #EXTINF:-1 tvg-name="Millwall vs Sheffield United" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_millwall_vs_sheffield_united_live.png" group-title="FOOTBALL||🔴LIVE NOW", Millwall vs Sheffield United
