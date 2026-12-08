@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Al Gharafa vs Al Nassr - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_gharafa_vs_al_nassr_live.png" group-title="FOOTBALL||🔴LIVE NOW", Al Gharafa vs Al Nassr - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
-#EXTINF:-1 tvg-name="Al Gharafa vs Al Nassr - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_gharafa_vs_al_nassr_live.png" group-title="FOOTBALL||🔴LIVE NOW", Al Gharafa vs Al Nassr - Stream 2
-https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-name="Villarreal vs Sabah - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_villarreal_vs_sabah_live.png" group-title="FOOTBALL||🔴LIVE NOW", Villarreal vs Sabah - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
 #EXTINF:-1 tvg-name="Villarreal vs Sabah - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_villarreal_vs_sabah_live.png" group-title="FOOTBALL||🔴LIVE NOW", Villarreal vs Sabah - Stream 2
@@ -43,8 +39,6 @@ https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/m
 #EXTINF:-1 tvg-name="Slovan Bratislava vs Shakhtar Donetsk (UEFA Champions League) - Starts 23:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_slovan_bratislava_vs_shakhtar_donetsk_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Slovan Bratislava vs Shakhtar Donetsk (UEFA Champions League) - Starts 23:15 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Dubai Capitals vs Sharjah Warriors" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_dubai_capitals_vs_sharjah_warriors_live.png" group-title="CRICKET||🔴LIVE NOW", Dubai Capitals vs Sharjah Warriors
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
 #EXTINF:-1 tvg-name="West Indies Women vs Pakistan Women (Women's T20) - Starts 04:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_west_indies_women_vs_pakistan_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", West Indies Women vs Pakistan Women (Women's T20) - Starts 04:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
