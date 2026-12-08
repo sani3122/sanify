@@ -1,7 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Al Gharafa vs Al Nassr (AFC Champions League Elite) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_gharafa_vs_al_nassr_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Gharafa vs Al Nassr (AFC Champions League Elite) - Starts 21:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Al Gharafa vs Al Nassr - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_gharafa_vs_al_nassr_live.png" group-title="FOOTBALL||🔴LIVE NOW", Al Gharafa vs Al Nassr - Stream 1
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
+#EXTINF:-1 tvg-name="Al Gharafa vs Al Nassr - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_gharafa_vs_al_nassr_live.png" group-title="FOOTBALL||🔴LIVE NOW", Al Gharafa vs Al Nassr - Stream 2
+https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-name="Villarreal vs Sabah (UEFA Champions League) - Starts 23:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_villarreal_vs_sabah_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Villarreal vs Sabah (UEFA Champions League) - Starts 23:15 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
