@@ -1,36 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Rayo Vallecano vs Athletic Bilbao" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_rayo_vallecano_vs_athletic_bilbao_live.png" group-title="FOOTBALL||🔴LIVE NOW", Rayo Vallecano vs Athletic Bilbao
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-name="Arsenal vs Real Madrid - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_real_madrid_live.png" group-title="FOOTBALL||🔴LIVE NOW", Arsenal vs Real Madrid - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
-#EXTINF:-1 tvg-name="Arsenal vs Real Madrid - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_real_madrid_live.png" group-title="FOOTBALL||🔴LIVE NOW", Arsenal vs Real Madrid - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
-#EXTINF:-1 tvg-name="Arsenal vs Real Madrid - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_real_madrid_live.png" group-title="FOOTBALL||🔴LIVE NOW", Arsenal vs Real Madrid - Stream 3
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
-#EXTINF:-1 tvg-name="Stuttgart vs Lille" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_stuttgart_vs_lille_live.png" group-title="FOOTBALL||🔴LIVE NOW", Stuttgart vs Lille
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein6.m3u8
-#EXTINF:-1 tvg-name="Liverpool vs FC Porto - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_liverpool_vs_fc_porto_live.png" group-title="FOOTBALL||🔴LIVE NOW", Liverpool vs FC Porto - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
-#EXTINF:-1 tvg-name="Liverpool vs FC Porto - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_liverpool_vs_fc_porto_live.png" group-title="FOOTBALL||🔴LIVE NOW", Liverpool vs FC Porto - Stream 2
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-name="Liverpool vs FC Porto - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_liverpool_vs_fc_porto_live.png" group-title="FOOTBALL||🔴LIVE NOW", Liverpool vs FC Porto - Stream 3
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos3.m3u8
-#EXTINF:-1 tvg-name="Borussia Dortmund vs Inter Milan - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_borussia_dortmund_vs_inter_milan_live.png" group-title="FOOTBALL||🔴LIVE NOW", Borussia Dortmund vs Inter Milan - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
-#EXTINF:-1 tvg-name="Borussia Dortmund vs Inter Milan - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_borussia_dortmund_vs_inter_milan_live.png" group-title="FOOTBALL||🔴LIVE NOW", Borussia Dortmund vs Inter Milan - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos5.m3u8
-#EXTINF:-1 tvg-name="PSV Eindhoven vs Atletico Madrid - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_psv_eindhoven_vs_atletico_madrid_live.png" group-title="FOOTBALL||🔴LIVE NOW", PSV Eindhoven vs Atletico Madrid - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
-#EXTINF:-1 tvg-name="PSV Eindhoven vs Atletico Madrid - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_psv_eindhoven_vs_atletico_madrid_live.png" group-title="FOOTBALL||🔴LIVE NOW", PSV Eindhoven vs Atletico Madrid - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos1.m3u8
-#EXTINF:-1 tvg-name="LASK Linz vs Fenerbahçe" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lask_linz_vs_fenerbah_e_live.png" group-title="FOOTBALL||🔴LIVE NOW", LASK Linz vs Fenerbahçe
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein7.m3u8
 #EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
