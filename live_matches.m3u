@@ -5,6 +5,9 @@ https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/m
 #EXTINF:-1 tvg-name="Slovan Bratislava vs Shakhtar Donetsk (UEFA Champions League) - Starts 23:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_slovan_bratislava_vs_shakhtar_donetsk_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Slovan Bratislava vs Shakhtar Donetsk (UEFA Champions League) - Starts 23:15 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Rayo Vallecano vs Athletic Bilbao (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_rayo_vallecano_vs_athletic_bilbao_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Rayo Vallecano vs Athletic Bilbao (La Liga) - Starts 01:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
 #EXTINF:-1 tvg-name="Arsenal vs Real Madrid (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_real_madrid_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Arsenal vs Real Madrid (UEFA Champions League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
@@ -25,9 +28,8 @@ https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/m
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
 #EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_live.png" group-title="CRICKET||🔴LIVE NOW", Australia vs New Zealand
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
-#EXTINF:-1 tvg-name="South Africa Women vs India Women (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa Women vs India Women (Test Match Cricket) - Starts 13:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="South Africa Women vs India Women" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_live.png" group-title="CRICKET||🔴LIVE NOW", South Africa Women vs India Women
+https://sxcce.dpdns.org/live/1084880.m3u8
 #EXTINF:-1 tvg-name="Sharjah Warriors vs Abu Dhabi Knight Riders (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sharjah_warriors_vs_abu_dhabi_knight_riders_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Sharjah Warriors vs Abu Dhabi Knight Riders (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
@@ -35,5 +37,8 @@ https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/m
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
 #EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women (Women's T20) - Starts 08:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", New Zealand Women vs Bangladesh Women (Women's T20) - Starts 08:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="South Africa Women vs India Women (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa Women vs India Women (Test Match Cricket) - Starts 13:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
