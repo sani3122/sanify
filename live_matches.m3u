@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Real Betis vs Como 1907 - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_betis_vs_como_1907_live.png" group-title="FOOTBALL||🔴LIVE NOW", Real Betis vs Como 1907 - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
-#EXTINF:-1 tvg-name="Real Betis vs Como 1907 - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_betis_vs_como_1907_live.png" group-title="FOOTBALL||🔴LIVE NOW", Real Betis vs Como 1907 - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports3.m3u8
-#EXTINF:-1 tvg-name="Real Betis vs Como 1907 - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_betis_vs_como_1907_live.png" group-title="FOOTBALL||🔴LIVE NOW", Real Betis vs Como 1907 - Stream 3
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos1.m3u8
-#EXTINF:-1 tvg-name="Real Betis vs Como 1907 - Stream 4" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_betis_vs_como_1907_live.png" group-title="FOOTBALL||🔴LIVE NOW", Real Betis vs Como 1907 - Stream 4
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
-#EXTINF:-1 tvg-name="Slovan Bratislava vs Shakhtar Donetsk - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_slovan_bratislava_vs_shakhtar_donetsk_live.png" group-title="FOOTBALL||🔴LIVE NOW", Slovan Bratislava vs Shakhtar Donetsk - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
-#EXTINF:-1 tvg-name="Slovan Bratislava vs Shakhtar Donetsk - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_slovan_bratislava_vs_shakhtar_donetsk_live.png" group-title="FOOTBALL||🔴LIVE NOW", Slovan Bratislava vs Shakhtar Donetsk - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos3.m3u8
 #EXTINF:-1 tvg-name="Rayo Vallecano vs Athletic Bilbao" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_rayo_vallecano_vs_athletic_bilbao_live.png" group-title="FOOTBALL||🔴LIVE NOW", Rayo Vallecano vs Athletic Bilbao
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
