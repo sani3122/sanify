@@ -23,8 +23,6 @@ https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/m
 #EXTINF:-1 tvg-name="LASK Linz vs Fenerbahçe (UEFA Champions League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lask_linz_vs_fenerbah_e_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", LASK Linz vs Fenerbahçe (UEFA Champions League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="West Indies Women vs Pakistan Women" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_west_indies_women_vs_pakistan_women_live.png" group-title="CRICKET||🔴LIVE NOW", West Indies Women vs Pakistan Women
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports4.m3u8
 #EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_live.png" group-title="CRICKET||🔴LIVE NOW", Australia vs New Zealand
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
 #EXTINF:-1 tvg-name="South Africa Women vs India Women (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa Women vs India Women (Test Match Cricket) - Starts 13:30 BST
