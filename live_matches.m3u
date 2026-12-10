@@ -2,10 +2,7 @@
 #EXTINF:-1 tvg-name="Australia vs New Zealand - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_live.png" group-title="CRICKET||🔴LIVE NOW", Australia vs New Zealand - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
 #EXTINF:-1 tvg-name="Australia vs New Zealand - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_live.png" group-title="CRICKET||🔴LIVE NOW", Australia vs New Zealand - Stream 2
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=origin=https://sxcce.dpdns.org&referer=https://sxcce.dpdns.org/
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https://sxcce.dpdns.org/live/1084880.m3u8
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https://sxcce.dpdns.org/live/1084880.m3u8|origin=https://sxcce.dpdns.org&referer=https://sxcce.dpdns.org/
 #EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_live.png" group-title="CRICKET||🔴LIVE NOW", New Zealand Women vs Bangladesh Women
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
