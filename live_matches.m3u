@@ -65,6 +65,12 @@ https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/m
 #EXTINF:-1 tvg-name="Crystal Palace vs Manchester United (Premier League) - Starts 00:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_crystal_palace_vs_manchester_united_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Crystal Palace vs Manchester United (Premier League) - Starts 00:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Napoli vs AC Milan (Serie A) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_napoli_vs_ac_milan_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Napoli vs AC Milan (Serie A) - Starts 01:15 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
+#EXTINF:-1 tvg-name="Real Madrid vs Osasuna (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_madrid_vs_osasuna_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Real Madrid vs Osasuna (La Liga) - Starts 01:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
 #EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 07:50 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
