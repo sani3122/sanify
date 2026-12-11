@@ -1,14 +1,14 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Almería vs Albacete - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_almer_a_vs_albacete_live_130416246.png" group-title="FOOTBALL||🔴LIVE NOW", Almería vs Albacete - Stream 1
+#EXTINF:-1 tvg-name="Almería vs Albacete - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_almer_a_vs_albacete_live_762050957.png" group-title="FOOTBALL||🔴LIVE NOW", Almería vs Albacete - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
-#EXTINF:-1 tvg-name="Almería vs Albacete - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_almer_a_vs_albacete_live_130416246.png" group-title="FOOTBALL||🔴LIVE NOW", Almería vs Albacete - Stream 2
+#EXTINF:-1 tvg-name="Almería vs Albacete - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_almer_a_vs_albacete_live_762050957.png" group-title="FOOTBALL||🔴LIVE NOW", Almería vs Albacete - Stream 2
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein6.m3u8
-#EXTINF:-1 tvg-name="Udinese vs Frosinone - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_udinese_vs_frosinone_live_203229127.png" group-title="FOOTBALL||🔴LIVE NOW", Udinese vs Frosinone - Stream 1
+#EXTINF:-1 tvg-name="Udinese vs Frosinone - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_udinese_vs_frosinone_live_909094443.png" group-title="FOOTBALL||🔴LIVE NOW", Udinese vs Frosinone - Stream 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-name="Udinese vs Frosinone - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_udinese_vs_frosinone_live_203229127.png" group-title="FOOTBALL||🔴LIVE NOW", Udinese vs Frosinone - Stream 2
+#EXTINF:-1 tvg-name="Udinese vs Frosinone - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_udinese_vs_frosinone_live_909094443.png" group-title="FOOTBALL||🔴LIVE NOW", Udinese vs Frosinone - Stream 2
 https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Elche vs Sevilla" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_elche_vs_sevilla_live_808257932.png" group-title="FOOTBALL||🔴LIVE NOW", Elche vs Sevilla
+#EXTINF:-1 tvg-name="Elche vs Sevilla" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_elche_vs_sevilla_live_166220300.png" group-title="FOOTBALL||🔴LIVE NOW", Elche vs Sevilla
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
