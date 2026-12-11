@@ -80,8 +80,6 @@ https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/m
 #EXTINF:-1 tvg-name="Real Madrid vs Osasuna (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_madrid_vs_osasuna_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Real Madrid vs Osasuna (La Liga) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="South Africa Women vs India Women" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_live.png" group-title="CRICKET||🔴LIVE NOW", South Africa Women vs India Women
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportscricket.m3u8
 #EXTINF:-1 tvg-name="Sharjah Warriors vs MI Emirates" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sharjah_warriors_vs_mi_emirates_live.png" group-title="CRICKET||🔴LIVE NOW", Sharjah Warriors vs MI Emirates
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
