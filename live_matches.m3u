@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Elche vs Sevilla" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_elche_vs_sevilla_live_927861184.png" group-title="FOOTBALL||🔴LIVE NOW", Elche vs Sevilla
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
+#EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women (Women's T20) - Starts 05:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_upcoming_644409367.png" group-title="CRICKET||🔜UPCOMING EVENT", New Zealand Women vs Bangladesh Women (Women's T20) - Starts 05:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
