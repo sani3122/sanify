@@ -1,45 +1,45 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Crystal Palace vs Manchester United - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_crystal_palace_vs_manchester_united_live_588799321.png" group-title="FOOTBALL||🔴LIVE NOW", Crystal Palace vs Manchester United - Stream 1
+#EXTINF:-1 tvg-name="Crystal Palace vs Manchester United - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_crystal_palace_vs_manchester_united_live_991178508.png" group-title="FOOTBALL||🔴LIVE NOW", Crystal Palace vs Manchester United - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
-#EXTINF:-1 tvg-name="Crystal Palace vs Manchester United - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_crystal_palace_vs_manchester_united_live_588799321.png" group-title="FOOTBALL||🔴LIVE NOW", Crystal Palace vs Manchester United - Stream 2
+#EXTINF:-1 tvg-name="Crystal Palace vs Manchester United - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_crystal_palace_vs_manchester_united_live_991178508.png" group-title="FOOTBALL||🔴LIVE NOW", Crystal Palace vs Manchester United - Stream 2
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
-#EXTINF:-1 tvg-name="Napoli vs AC Milan - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_napoli_vs_ac_milan_live_786410009.png" group-title="FOOTBALL||🔴LIVE NOW", Napoli vs AC Milan - Stream 1
+#EXTINF:-1 tvg-name="Napoli vs AC Milan - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_napoli_vs_ac_milan_live_718835093.png" group-title="FOOTBALL||🔴LIVE NOW", Napoli vs AC Milan - Stream 1
 https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Napoli vs AC Milan - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_napoli_vs_ac_milan_live_786410009.png" group-title="FOOTBALL||🔴LIVE NOW", Napoli vs AC Milan - Stream 2
+#EXTINF:-1 tvg-name="Napoli vs AC Milan - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_napoli_vs_ac_milan_live_718835093.png" group-title="FOOTBALL||🔴LIVE NOW", Napoli vs AC Milan - Stream 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-name="Napoli vs AC Milan - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_napoli_vs_ac_milan_live_786410009.png" group-title="FOOTBALL||🔴LIVE NOW", Napoli vs AC Milan - Stream 3
+#EXTINF:-1 tvg-name="Napoli vs AC Milan - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_napoli_vs_ac_milan_live_718835093.png" group-title="FOOTBALL||🔴LIVE NOW", Napoli vs AC Milan - Stream 3
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
-#EXTINF:-1 tvg-name="Lyon vs Marseille" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lyon_vs_marseille_live_234792133.png" group-title="FOOTBALL||🔴LIVE NOW", Lyon vs Marseille
+#EXTINF:-1 tvg-name="Lyon vs Marseille" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lyon_vs_marseille_live_703191313.png" group-title="FOOTBALL||🔴LIVE NOW", Lyon vs Marseille
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
-#EXTINF:-1 tvg-name="Real Madrid vs Osasuna - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_madrid_vs_osasuna_live_336589264.png" group-title="FOOTBALL||🔴LIVE NOW", Real Madrid vs Osasuna - Stream 1
+#EXTINF:-1 tvg-name="Real Madrid vs Osasuna - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_madrid_vs_osasuna_live_152571322.png" group-title="FOOTBALL||🔴LIVE NOW", Real Madrid vs Osasuna - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
-#EXTINF:-1 tvg-name="Real Madrid vs Osasuna - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_madrid_vs_osasuna_live_336589264.png" group-title="FOOTBALL||🔴LIVE NOW", Real Madrid vs Osasuna - Stream 2
+#EXTINF:-1 tvg-name="Real Madrid vs Osasuna - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_madrid_vs_osasuna_live_152571322.png" group-title="FOOTBALL||🔴LIVE NOW", Real Madrid vs Osasuna - Stream 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-name="Real Madrid vs Osasuna - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_madrid_vs_osasuna_live_336589264.png" group-title="FOOTBALL||🔴LIVE NOW", Real Madrid vs Osasuna - Stream 3
+#EXTINF:-1 tvg-name="Real Madrid vs Osasuna - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_madrid_vs_osasuna_live_152571322.png" group-title="FOOTBALL||🔴LIVE NOW", Real Madrid vs Osasuna - Stream 3
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos1.m3u8
-#EXTINF:-1 tvg-name="Real Valladolid vs Tenerife" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_valladolid_vs_tenerife_live_765316342.png" group-title="FOOTBALL||🔴LIVE NOW", Real Valladolid vs Tenerife
+#EXTINF:-1 tvg-name="Real Valladolid vs Tenerife" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_valladolid_vs_tenerife_live_807658013.png" group-title="FOOTBALL||🔴LIVE NOW", Real Valladolid vs Tenerife
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
-#EXTINF:-1 tvg-name="Atalanta vs Genoa (Serie A) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atalanta_vs_genoa_upcoming_681566215.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Atalanta vs Genoa (Serie A) - Starts 23:00 BST
+#EXTINF:-1 tvg-name="Atalanta vs Genoa (Serie A) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atalanta_vs_genoa_upcoming_623687981.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Atalanta vs Genoa (Serie A) - Starts 23:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Juventus vs Monza (Serie A) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_juventus_vs_monza_upcoming_667992036.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Juventus vs Monza (Serie A) - Starts 01:15 BST
+#EXTINF:-1 tvg-name="Juventus vs Monza (Serie A) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_juventus_vs_monza_upcoming_511150685.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Juventus vs Monza (Serie A) - Starts 01:15 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Hull City vs Tottenham Hotspur (Premier League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_hull_city_vs_tottenham_hotspur_upcoming_653523762.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Hull City vs Tottenham Hotspur (Premier League) - Starts 01:30 BST
+#EXTINF:-1 tvg-name="Hull City vs Tottenham Hotspur (Premier League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_hull_city_vs_tottenham_hotspur_upcoming_538522388.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Hull City vs Tottenham Hotspur (Premier League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Espanyol vs Celta Vigo (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_espanyol_vs_celta_vigo_upcoming_388622454.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Espanyol vs Celta Vigo (La Liga) - Starts 01:30 BST
+#EXTINF:-1 tvg-name="Espanyol vs Celta Vigo (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_espanyol_vs_celta_vigo_upcoming_327691242.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Espanyol vs Celta Vigo (La Liga) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Assam vs Kerala (Vijay Hazare Trophy) - Starts 09:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_assam_vs_kerala_upcoming_155491053.png" group-title="CRICKET||🔜UPCOMING EVENT", Assam vs Kerala (Vijay Hazare Trophy) - Starts 09:00 BST
+#EXTINF:-1 tvg-name="Assam vs Kerala (Vijay Hazare Trophy) - Starts 09:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_assam_vs_kerala_upcoming_907782230.png" group-title="CRICKET||🔜UPCOMING EVENT", Assam vs Kerala (Vijay Hazare Trophy) - Starts 09:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Abu Dhabi Knight Riders vs Dubai Capitals (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_abu_dhabi_knight_riders_vs_dubai_capitals_upcoming_248818711.png" group-title="CRICKET||🔜UPCOMING EVENT", Abu Dhabi Knight Riders vs Dubai Capitals (International League T20) - Starts 20:00 BST
+#EXTINF:-1 tvg-name="Abu Dhabi Knight Riders vs Dubai Capitals (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_abu_dhabi_knight_riders_vs_dubai_capitals_upcoming_606498955.png" group-title="CRICKET||🔜UPCOMING EVENT", Abu Dhabi Knight Riders vs Dubai Capitals (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
