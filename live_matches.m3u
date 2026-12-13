@@ -1,76 +1,75 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Lazio vs Roma - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_live_954054395.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Roma - Stream 1
+#EXTINF:-1 tvg-name="Lazio vs Roma - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_live_996996615.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Roma - Stream 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-name="Lazio vs Roma - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_live_954054395.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Roma - Stream 2
+#EXTINF:-1 tvg-name="Lazio vs Roma - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_live_996996615.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Roma - Stream 2
 https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Lazio vs Roma - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_live_954054395.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Roma - Stream 3
+#EXTINF:-1 tvg-name="Lazio vs Roma - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_live_996996615.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Roma - Stream 3
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
-#EXTINF:-1 tvg-name="Lazio vs Roma - Stream 4" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_live_954054395.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Roma - Stream 4
+#EXTINF:-1 tvg-name="Lazio vs Roma - Stream 4" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_live_996996615.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Roma - Stream 4
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports3.m3u8
-#EXTINF:-1 tvg-name="Lazio vs Roma - Stream 5" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_live_954054395.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Roma - Stream 5
+#EXTINF:-1 tvg-name="Lazio vs Roma - Stream 5" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_live_996996615.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Roma - Stream 5
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos1.m3u8
-#EXTINF:-1 tvg-name="Lazio vs Roma - Stream 6" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_live_954054395.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Roma - Stream 6
+#EXTINF:-1 tvg-name="Lazio vs Roma - Stream 6" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lazio_vs_roma_live_996996615.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Roma - Stream 6
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
-#EXTINF:-1 tvg-name="Atletico Madrid vs Valencia (La Liga) - Starts 18:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atletico_madrid_vs_valencia_upcoming_569540100.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Atletico Madrid vs Valencia (La Liga) - Starts 18:30 BST
+#EXTINF:-1 tvg-name="Atletico Madrid vs Valencia (La Liga) - Starts 18:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atletico_madrid_vs_valencia_upcoming_455752422.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Atletico Madrid vs Valencia (La Liga) - Starts 18:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Arsenal vs Bournemouth (Premier League) - Starts 19:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_bournemouth_upcoming_683587099.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Arsenal vs Bournemouth (Premier League) - Starts 19:30 BST
+#EXTINF:-1 tvg-name="Arsenal vs Bournemouth (Premier League) - Starts 19:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_bournemouth_upcoming_438066740.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Arsenal vs Bournemouth (Premier League) - Starts 19:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Brighton vs Everton (Premier League) - Starts 19:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_brighton_vs_everton_upcoming_677820149.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Brighton vs Everton (Premier League) - Starts 19:30 BST
+#EXTINF:-1 tvg-name="Brighton vs Everton (Premier League) - Starts 19:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_brighton_vs_everton_upcoming_316931010.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Brighton vs Everton (Premier League) - Starts 19:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Inter Milan vs Torino (Serie A) - Starts 19:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_inter_milan_vs_torino_upcoming_751121837.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Inter Milan vs Torino (Serie A) - Starts 19:30 BST
+#EXTINF:-1 tvg-name="Inter Milan vs Torino (Serie A) - Starts 19:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_inter_milan_vs_torino_upcoming_746790775.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Inter Milan vs Torino (Serie A) - Starts 19:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Deportivo vs Athletic Bilbao (La Liga) - Starts 20:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_deportivo_vs_athletic_bilbao_upcoming_503980989.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Deportivo vs Athletic Bilbao (La Liga) - Starts 20:45 BST
+#EXTINF:-1 tvg-name="Deportivo vs Athletic Bilbao (La Liga) - Starts 20:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_deportivo_vs_athletic_bilbao_upcoming_497072132.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Deportivo vs Athletic Bilbao (La Liga) - Starts 20:45 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Coventry City vs Aston Villa (Premier League) - Starts 22:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_coventry_city_vs_aston_villa_upcoming_743088175.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Coventry City vs Aston Villa (Premier League) - Starts 22:00 BST
+#EXTINF:-1 tvg-name="Coventry City vs Aston Villa (Premier League) - Starts 22:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_coventry_city_vs_aston_villa_upcoming_466569344.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Coventry City vs Aston Villa (Premier League) - Starts 22:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Hoffenheim vs Bayern Munich (Bundesliga) - Starts 22:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_hoffenheim_vs_bayern_munich_upcoming_624131633.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Hoffenheim vs Bayern Munich (Bundesliga) - Starts 22:00 BST
+#EXTINF:-1 tvg-name="Hoffenheim vs Bayern Munich (Bundesliga) - Starts 22:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_hoffenheim_vs_bayern_munich_upcoming_157091558.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Hoffenheim vs Bayern Munich (Bundesliga) - Starts 22:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Parma vs Fiorentina (Serie A) - Starts 22:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_parma_vs_fiorentina_upcoming_796147273.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Parma vs Fiorentina (Serie A) - Starts 22:30 BST
+#EXTINF:-1 tvg-name="Parma vs Fiorentina (Serie A) - Starts 22:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_parma_vs_fiorentina_upcoming_107498475.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Parma vs Fiorentina (Serie A) - Starts 22:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Real Sociedad vs Getafe (La Liga) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_sociedad_vs_getafe_upcoming_395190220.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Real Sociedad vs Getafe (La Liga) - Starts 23:00 BST
+#EXTINF:-1 tvg-name="Real Sociedad vs Getafe (La Liga) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_sociedad_vs_getafe_upcoming_404226802.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Real Sociedad vs Getafe (La Liga) - Starts 23:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Córdoba vs Castellón (La Liga) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_c_rdoba_vs_castell_n_upcoming_387690873.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Córdoba vs Castellón (La Liga) - Starts 23:00 BST
+#EXTINF:-1 tvg-name="Córdoba vs Castellón (La Liga) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_c_rdoba_vs_castell_n_upcoming_828790949.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Córdoba vs Castellón (La Liga) - Starts 23:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Crystal Palace vs Manchester United (Premier League) - Starts 00:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_crystal_palace_vs_manchester_united_upcoming_700800667.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Crystal Palace vs Manchester United (Premier League) - Starts 00:30 BST
+#EXTINF:-1 tvg-name="Crystal Palace vs Manchester United (Premier League) - Starts 00:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_crystal_palace_vs_manchester_united_upcoming_626739153.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Crystal Palace vs Manchester United (Premier League) - Starts 00:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Napoli vs AC Milan (Serie A) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_napoli_vs_ac_milan_upcoming_668706260.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Napoli vs AC Milan (Serie A) - Starts 01:15 BST
+#EXTINF:-1 tvg-name="Napoli vs AC Milan (Serie A) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_napoli_vs_ac_milan_upcoming_327314973.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Napoli vs AC Milan (Serie A) - Starts 01:15 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Lyon vs Marseille (Ligue 1) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lyon_vs_marseille_upcoming_733326727.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Lyon vs Marseille (Ligue 1) - Starts 01:15 BST
+#EXTINF:-1 tvg-name="Lyon vs Marseille (Ligue 1) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lyon_vs_marseille_upcoming_369129003.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Lyon vs Marseille (Ligue 1) - Starts 01:15 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Real Madrid vs Osasuna (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_madrid_vs_osasuna_upcoming_774577838.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Real Madrid vs Osasuna (La Liga) - Starts 01:30 BST
+#EXTINF:-1 tvg-name="Real Madrid vs Osasuna (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_madrid_vs_osasuna_upcoming_780247841.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Real Madrid vs Osasuna (La Liga) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Real Valladolid vs Tenerife (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_valladolid_vs_tenerife_upcoming_482039578.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Real Valladolid vs Tenerife (La Liga) - Starts 01:30 BST
+#EXTINF:-1 tvg-name="Real Valladolid vs Tenerife (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_valladolid_vs_tenerife_upcoming_800366249.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Real Valladolid vs Tenerife (La Liga) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="India vs Sri Lanka - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_india_vs_sri_lanka_live_979422022.png" group-title="CRICKET||🔴LIVE NOW", India vs Sri Lanka - Stream 1
+#EXTINF:-1 tvg-name="India vs Sri Lanka - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_india_vs_sri_lanka_live_161275026.png" group-title="CRICKET||🔴LIVE NOW", India vs Sri Lanka - Stream 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-name="India vs Sri Lanka - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_india_vs_sri_lanka_live_979422022.png" group-title="CRICKET||🔴LIVE NOW", India vs Sri Lanka - Stream 2
+#EXTINF:-1 tvg-name="India vs Sri Lanka - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_india_vs_sri_lanka_live_161275026.png" group-title="CRICKET||🔴LIVE NOW", India vs Sri Lanka - Stream 2
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fstarsports2.m3u8
-#EXTINF:-1 tvg-name="Dubai Capitals vs MI Emirates" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_dubai_capitals_vs_mi_emirates_live_730579383.png" group-title="CRICKET||🔴LIVE NOW", Dubai Capitals vs MI Emirates
+#EXTINF:-1 tvg-name="Dubai Capitals vs MI Emirates" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_dubai_capitals_vs_mi_emirates_live_310466680.png" group-title="CRICKET||🔴LIVE NOW", Dubai Capitals vs MI Emirates
 http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
-#EXTINF:-1 tvg-name="South Africa vs Bangladesh (Twenty20 International) - Starts 18:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_bangladesh_upcoming_877202217.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs Bangladesh (Twenty20 International) - Starts 18:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Desert Vipers vs Gulf Giants (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_desert_vipers_vs_gulf_giants_upcoming_205413924.png" group-title="CRICKET||🔜UPCOMING EVENT", Desert Vipers vs Gulf Giants (International League T20) - Starts 20:00 BST
+#EXTINF:-1 tvg-name="South Africa vs Bangladesh" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_bangladesh_live_234328714.png" group-title="CRICKET||🔴LIVE NOW", South Africa vs Bangladesh
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportscricket.m3u8
+#EXTINF:-1 tvg-name="Desert Vipers vs Gulf Giants (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_desert_vipers_vs_gulf_giants_upcoming_280849030.png" group-title="CRICKET||🔜UPCOMING EVENT", Desert Vipers vs Gulf Giants (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
