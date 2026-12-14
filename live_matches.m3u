@@ -1,28 +1,28 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Atalanta vs Genoa - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atalanta_vs_genoa_live_348940927.png" group-title="FOOTBALL||🔴LIVE NOW", Atalanta vs Genoa - Stream 1
+#EXTINF:-1 tvg-name="Atalanta vs Genoa - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atalanta_vs_genoa_live_728730436.png" group-title="FOOTBALL||🔴LIVE NOW", Atalanta vs Genoa - Stream 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-name="Atalanta vs Genoa - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atalanta_vs_genoa_live_348940927.png" group-title="FOOTBALL||🔴LIVE NOW", Atalanta vs Genoa - Stream 2
+#EXTINF:-1 tvg-name="Atalanta vs Genoa - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atalanta_vs_genoa_live_728730436.png" group-title="FOOTBALL||🔴LIVE NOW", Atalanta vs Genoa - Stream 2
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos1.m3u8
-#EXTINF:-1 tvg-name="Juventus vs Monza (Serie A) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_juventus_vs_monza_upcoming_246942827.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Juventus vs Monza (Serie A) - Starts 01:15 BST
+#EXTINF:-1 tvg-name="Juventus vs Monza (Serie A) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_juventus_vs_monza_upcoming_444659518.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Juventus vs Monza (Serie A) - Starts 01:15 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Hull City vs Tottenham Hotspur (Premier League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_hull_city_vs_tottenham_hotspur_upcoming_272359990.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Hull City vs Tottenham Hotspur (Premier League) - Starts 01:30 BST
+#EXTINF:-1 tvg-name="Hull City vs Tottenham Hotspur (Premier League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_hull_city_vs_tottenham_hotspur_upcoming_859627121.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Hull City vs Tottenham Hotspur (Premier League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Espanyol vs Celta Vigo (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_espanyol_vs_celta_vigo_upcoming_812742161.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Espanyol vs Celta Vigo (La Liga) - Starts 01:30 BST
+#EXTINF:-1 tvg-name="Espanyol vs Celta Vigo (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_espanyol_vs_celta_vigo_upcoming_429965138.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Espanyol vs Celta Vigo (La Liga) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Abu Dhabi Knight Riders vs Dubai Capitals" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_abu_dhabi_knight_riders_vs_dubai_capitals_live_154495330.png" group-title="CRICKET||🔴LIVE NOW", Abu Dhabi Knight Riders vs Dubai Capitals
+#EXTINF:-1 tvg-name="Abu Dhabi Knight Riders vs Dubai Capitals" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_abu_dhabi_knight_riders_vs_dubai_capitals_live_892582001.png" group-title="CRICKET||🔴LIVE NOW", Abu Dhabi Knight Riders vs Dubai Capitals
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women (Women's T20) - Starts 08:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_upcoming_943891305.png" group-title="CRICKET||🔜UPCOMING EVENT", New Zealand Women vs Bangladesh Women (Women's T20) - Starts 08:30 BST
+#EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women (Women's T20) - Starts 08:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_upcoming_962426148.png" group-title="CRICKET||🔜UPCOMING EVENT", New Zealand Women vs Bangladesh Women (Women's T20) - Starts 08:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Brisbane Heat vs Sydney Sixers (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_brisbane_heat_vs_sydney_sixers_upcoming_984063286.png" group-title="CRICKET||🔜UPCOMING EVENT", Brisbane Heat vs Sydney Sixers (Big Bash League) - Starts 13:45 BST
+#EXTINF:-1 tvg-name="Brisbane Heat vs Sydney Sixers (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_brisbane_heat_vs_sydney_sixers_upcoming_175229194.png" group-title="CRICKET||🔜UPCOMING EVENT", Brisbane Heat vs Sydney Sixers (Big Bash League) - Starts 13:45 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
