@@ -1,27 +1,27 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Manchester City vs Bradford City - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_manchester_city_vs_bradford_city_live_495797248.png" group-title="FOOTBALL||🔴LIVE NOW", Manchester City vs Bradford City - Stream 1
+#EXTINF:-1 tvg-name="Manchester City vs Bradford City - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_manchester_city_vs_bradford_city_live_879018747.png" group-title="FOOTBALL||🔴LIVE NOW", Manchester City vs Bradford City - Stream 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-name="Manchester City vs Bradford City - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_manchester_city_vs_bradford_city_live_495797248.png" group-title="FOOTBALL||🔴LIVE NOW", Manchester City vs Bradford City - Stream 2
+#EXTINF:-1 tvg-name="Manchester City vs Bradford City - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_manchester_city_vs_bradford_city_live_879018747.png" group-title="FOOTBALL||🔴LIVE NOW", Manchester City vs Bradford City - Stream 2
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbeinspf2.m3u8
-#EXTINF:-1 tvg-name="Manchester City vs Bradford City - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_manchester_city_vs_bradford_city_live_495797248.png" group-title="FOOTBALL||🔴LIVE NOW", Manchester City vs Bradford City - Stream 3
+#EXTINF:-1 tvg-name="Manchester City vs Bradford City - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_manchester_city_vs_bradford_city_live_879018747.png" group-title="FOOTBALL||🔴LIVE NOW", Manchester City vs Bradford City - Stream 3
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
-#EXTINF:-1 tvg-name="Manchester City vs Bradford City - Stream 4" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_manchester_city_vs_bradford_city_live_495797248.png" group-title="FOOTBALL||🔴LIVE NOW", Manchester City vs Bradford City - Stream 4
+#EXTINF:-1 tvg-name="Manchester City vs Bradford City - Stream 4" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_manchester_city_vs_bradford_city_live_879018747.png" group-title="FOOTBALL||🔴LIVE NOW", Manchester City vs Bradford City - Stream 4
 https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Liverpool vs Bournemouth (Carabao Cup) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_liverpool_vs_bournemouth_upcoming_236133100.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Liverpool vs Bournemouth (Carabao Cup) - Starts 02:00 BST
+#EXTINF:-1 tvg-name="Liverpool vs Bournemouth (Carabao Cup) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_liverpool_vs_bournemouth_upcoming_309817377.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Liverpool vs Bournemouth (Carabao Cup) - Starts 02:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="South Africa Women vs India Women (One Day International) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_upcoming_255855820.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa Women vs India Women (One Day International) - Starts 13:30 BST
+#EXTINF:-1 tvg-name="South Africa Women vs India Women (One Day International) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_upcoming_521714417.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa Women vs India Women (One Day International) - Starts 13:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="India vs Sri Lanka (One Day International) - Starts 14:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_india_vs_sri_lanka_upcoming_614096345.png" group-title="CRICKET||🔜UPCOMING EVENT", India vs Sri Lanka (One Day International) - Starts 14:00 BST
+#EXTINF:-1 tvg-name="India vs Sri Lanka (One Day International) - Starts 14:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_india_vs_sri_lanka_upcoming_675118353.png" group-title="CRICKET||🔜UPCOMING EVENT", India vs Sri Lanka (One Day International) - Starts 14:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="TBC vs TBC (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_tbc_vs_tbc_upcoming_974220933.png" group-title="CRICKET||🔜UPCOMING EVENT", TBC vs TBC (International League T20) - Starts 20:00 BST
+#EXTINF:-1 tvg-name="TBC vs TBC (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_tbc_vs_tbc_upcoming_200782664.png" group-title="CRICKET||🔜UPCOMING EVENT", TBC vs TBC (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
-#EXTINF:-1 tvg-name="Gulf Giants vs Abu Dhabi Knight Riders (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_gulf_giants_vs_abu_dhabi_knight_riders_upcoming_470004853.png" group-title="CRICKET||🔜UPCOMING EVENT", Gulf Giants vs Abu Dhabi Knight Riders (International League T20) - Starts 20:00 BST
+#EXTINF:-1 tvg-name="Gulf Giants vs Abu Dhabi Knight Riders (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_gulf_giants_vs_abu_dhabi_knight_riders_upcoming_752104027.png" group-title="CRICKET||🔜UPCOMING EVENT", Gulf Giants vs Abu Dhabi Knight Riders (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8
