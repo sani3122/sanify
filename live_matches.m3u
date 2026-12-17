@@ -1,81 +1,81 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Fleetwood Town vs Everton - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fleetwood_town_vs_everton_live_547780869.png" group-title="FOOTBALL||🔴LIVE NOW", Fleetwood Town vs Everton - Stream 1
+#EXTINF:-1 tvg-name="Fleetwood Town vs Everton - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fleetwood_town_vs_everton_live_171364625.png" group-title="FOOTBALL||🔴LIVE NOW", Fleetwood Town vs Everton - Stream 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-name="Fleetwood Town vs Everton - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fleetwood_town_vs_everton_live_547780869.png" group-title="FOOTBALL||🔴LIVE NOW", Fleetwood Town vs Everton - Stream 2
+#EXTINF:-1 tvg-name="Fleetwood Town vs Everton - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fleetwood_town_vs_everton_live_171364625.png" group-title="FOOTBALL||🔴LIVE NOW", Fleetwood Town vs Everton - Stream 2
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbeinspf2.m3u8
-#EXTINF:-1 tvg-name="Fleetwood Town vs Everton - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fleetwood_town_vs_everton_live_547780869.png" group-title="FOOTBALL||🔴LIVE NOW", Fleetwood Town vs Everton - Stream 3
+#EXTINF:-1 tvg-name="Fleetwood Town vs Everton - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fleetwood_town_vs_everton_live_171364625.png" group-title="FOOTBALL||🔴LIVE NOW", Fleetwood Town vs Everton - Stream 3
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein9.m3u8
-#EXTINF:-1 tvg-name="Fleetwood Town vs Everton - Stream 4" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fleetwood_town_vs_everton_live_547780869.png" group-title="FOOTBALL||🔴LIVE NOW", Fleetwood Town vs Everton - Stream 4
+#EXTINF:-1 tvg-name="Fleetwood Town vs Everton - Stream 4" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fleetwood_town_vs_everton_live_171364625.png" group-title="FOOTBALL||🔴LIVE NOW", Fleetwood Town vs Everton - Stream 4
 https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Panathinaikos vs Brighton - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_panathinaikos_vs_brighton_live_874970080.png" group-title="FOOTBALL||🔴LIVE NOW", Panathinaikos vs Brighton - Stream 1
+#EXTINF:-1 tvg-name="Panathinaikos vs Brighton - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_panathinaikos_vs_brighton_live_851863764.png" group-title="FOOTBALL||🔴LIVE NOW", Panathinaikos vs Brighton - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
-#EXTINF:-1 tvg-name="Panathinaikos vs Brighton - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_panathinaikos_vs_brighton_live_874970080.png" group-title="FOOTBALL||🔴LIVE NOW", Panathinaikos vs Brighton - Stream 2
+#EXTINF:-1 tvg-name="Panathinaikos vs Brighton - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_panathinaikos_vs_brighton_live_851863764.png" group-title="FOOTBALL||🔴LIVE NOW", Panathinaikos vs Brighton - Stream 2
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
-#EXTINF:-1 tvg-name="Panathinaikos vs Brighton - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_panathinaikos_vs_brighton_live_874970080.png" group-title="FOOTBALL||🔴LIVE NOW", Panathinaikos vs Brighton - Stream 3
+#EXTINF:-1 tvg-name="Panathinaikos vs Brighton - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_panathinaikos_vs_brighton_live_851863764.png" group-title="FOOTBALL||🔴LIVE NOW", Panathinaikos vs Brighton - Stream 3
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos5.m3u8
-#EXTINF:-1 tvg-name="Sporting Braga vs Egnatia" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_sporting_braga_vs_egnatia_live_419052417.png" group-title="FOOTBALL||🔴LIVE NOW", Sporting Braga vs Egnatia
+#EXTINF:-1 tvg-name="Sporting Braga vs Egnatia" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_sporting_braga_vs_egnatia_live_523638392.png" group-title="FOOTBALL||🔴LIVE NOW", Sporting Braga vs Egnatia
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein6.m3u8
-#EXTINF:-1 tvg-name="Kauno Zalgiris vs Freiburg" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_kauno_zalgiris_vs_freiburg_live_150768685.png" group-title="FOOTBALL||🔴LIVE NOW", Kauno Zalgiris vs Freiburg
+#EXTINF:-1 tvg-name="Kauno Zalgiris vs Freiburg" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_kauno_zalgiris_vs_freiburg_live_559548967.png" group-title="FOOTBALL||🔴LIVE NOW", Kauno Zalgiris vs Freiburg
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein8.m3u8
-#EXTINF:-1 tvg-name="Pafos FC vs Hearts" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_pafos_fc_vs_hearts_live_933785867.png" group-title="FOOTBALL||🔴LIVE NOW", Pafos FC vs Hearts
+#EXTINF:-1 tvg-name="Pafos FC vs Hearts" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_pafos_fc_vs_hearts_live_205878549.png" group-title="FOOTBALL||🔴LIVE NOW", Pafos FC vs Hearts
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-name="Ajax vs Getafe - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ajax_vs_getafe_live_566439504.png" group-title="FOOTBALL||🔴LIVE NOW", Ajax vs Getafe - Stream 1
+#EXTINF:-1 tvg-name="Ajax vs Getafe - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ajax_vs_getafe_live_497287106.png" group-title="FOOTBALL||🔴LIVE NOW", Ajax vs Getafe - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
-#EXTINF:-1 tvg-name="Ajax vs Getafe - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ajax_vs_getafe_live_566439504.png" group-title="FOOTBALL||🔴LIVE NOW", Ajax vs Getafe - Stream 2
+#EXTINF:-1 tvg-name="Ajax vs Getafe - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ajax_vs_getafe_live_497287106.png" group-title="FOOTBALL||🔴LIVE NOW", Ajax vs Getafe - Stream 2
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports3.m3u8
-#EXTINF:-1 tvg-name="Ajax vs Getafe - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ajax_vs_getafe_live_566439504.png" group-title="FOOTBALL||🔴LIVE NOW", Ajax vs Getafe - Stream 3
+#EXTINF:-1 tvg-name="Ajax vs Getafe - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ajax_vs_getafe_live_497287106.png" group-title="FOOTBALL||🔴LIVE NOW", Ajax vs Getafe - Stream 3
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos1.m3u8
-#EXTINF:-1 tvg-name="Atalanta vs Mjällby AIF - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atalanta_vs_mj_llby_aif_live_761512684.png" group-title="FOOTBALL||🔴LIVE NOW", Atalanta vs Mjällby AIF - Stream 1
+#EXTINF:-1 tvg-name="Atalanta vs Mjällby AIF - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atalanta_vs_mj_llby_aif_live_265070029.png" group-title="FOOTBALL||🔴LIVE NOW", Atalanta vs Mjällby AIF - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
-#EXTINF:-1 tvg-name="Atalanta vs Mjällby AIF - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atalanta_vs_mj_llby_aif_live_761512684.png" group-title="FOOTBALL||🔴LIVE NOW", Atalanta vs Mjällby AIF - Stream 2
+#EXTINF:-1 tvg-name="Atalanta vs Mjällby AIF - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atalanta_vs_mj_llby_aif_live_265070029.png" group-title="FOOTBALL||🔴LIVE NOW", Atalanta vs Mjällby AIF - Stream 2
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos3.m3u8
-#EXTINF:-1 tvg-name="AA Gent vs Brann" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aa_gent_vs_brann_live_197142584.png" group-title="FOOTBALL||🔴LIVE NOW", AA Gent vs Brann
+#EXTINF:-1 tvg-name="AA Gent vs Brann" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aa_gent_vs_brann_live_182271985.png" group-title="FOOTBALL||🔴LIVE NOW", AA Gent vs Brann
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein7.m3u8
-#EXTINF:-1 tvg-name="Monaco vs Lincoln Red Imps" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_monaco_vs_lincoln_red_imps_live_549769893.png" group-title="FOOTBALL||🔴LIVE NOW", Monaco vs Lincoln Red Imps
+#EXTINF:-1 tvg-name="Monaco vs Lincoln Red Imps" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_monaco_vs_lincoln_red_imps_live_780328269.png" group-title="FOOTBALL||🔴LIVE NOW", Monaco vs Lincoln Red Imps
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
-#EXTINF:-1 tvg-name="Twente vs Kairat Almaty" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_twente_vs_kairat_almaty_live_373637354.png" group-title="FOOTBALL||🔴LIVE NOW", Twente vs Kairat Almaty
+#EXTINF:-1 tvg-name="Twente vs Kairat Almaty" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_twente_vs_kairat_almaty_live_497058550.png" group-title="FOOTBALL||🔴LIVE NOW", Twente vs Kairat Almaty
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
-#EXTINF:-1 tvg-name="Red Star Belgrade vs Trabzonspor" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_red_star_belgrade_vs_trabzonspor_live_352189286.png" group-title="FOOTBALL||🔴LIVE NOW", Red Star Belgrade vs Trabzonspor
+#EXTINF:-1 tvg-name="Red Star Belgrade vs Trabzonspor" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_red_star_belgrade_vs_trabzonspor_live_720990037.png" group-title="FOOTBALL||🔴LIVE NOW", Red Star Belgrade vs Trabzonspor
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
-#EXTINF:-1 tvg-name="Nordsjælland vs KuPS Kuopio" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_nordsj_lland_vs_kups_kuopio_live_176188333.png" group-title="FOOTBALL||🔴LIVE NOW", Nordsjælland vs KuPS Kuopio
+#EXTINF:-1 tvg-name="Nordsjælland vs KuPS Kuopio" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_nordsj_lland_vs_kups_kuopio_live_302426683.png" group-title="FOOTBALL||🔴LIVE NOW", Nordsjælland vs KuPS Kuopio
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
-#EXTINF:-1 tvg-name="Jablonec vs Iberia 1999" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_jablonec_vs_iberia_1999_live_949282820.png" group-title="FOOTBALL||🔴LIVE NOW", Jablonec vs Iberia 1999
+#EXTINF:-1 tvg-name="Jablonec vs Iberia 1999" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_jablonec_vs_iberia_1999_live_183335000.png" group-title="FOOTBALL||🔴LIVE NOW", Jablonec vs Iberia 1999
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
-#EXTINF:-1 tvg-name="Pyramids vs Al Hilal Omdurman (UEFA Champions League) - Starts 22:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_pyramids_vs_al_hilal_omdurman_upcoming_366842219.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Pyramids vs Al Hilal Omdurman (UEFA Champions League) - Starts 22:00 BST
+#EXTINF:-1 tvg-name="Pyramids vs Al Hilal Omdurman (UEFA Champions League) - Starts 22:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_pyramids_vs_al_hilal_omdurman_upcoming_470794793.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Pyramids vs Al Hilal Omdurman (UEFA Champions League) - Starts 22:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/pyramids_vs_al_hilal_omdurman_upcoming_366842219.m3u8
-#EXTINF:-1 tvg-name="Frosinone vs Lazio (Serie A) - Starts 23:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_frosinone_vs_lazio_upcoming_425269280.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Frosinone vs Lazio (Serie A) - Starts 23:30 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/pyramids_vs_al_hilal_omdurman_upcoming_470794793.m3u8
+#EXTINF:-1 tvg-name="Frosinone vs Lazio (Serie A) - Starts 23:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_frosinone_vs_lazio_upcoming_246301373.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Frosinone vs Lazio (Serie A) - Starts 23:30 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/frosinone_vs_lazio_upcoming_425269280.m3u8
-#EXTINF:-1 tvg-name="Espérance ST vs Petro de Luanda (UEFA Champions League) - Starts 01:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_esp_rance_st_vs_petro_de_luanda_upcoming_968107712.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Espérance ST vs Petro de Luanda (UEFA Champions League) - Starts 01:00 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/frosinone_vs_lazio_upcoming_246301373.m3u8
+#EXTINF:-1 tvg-name="Espérance ST vs Petro de Luanda (UEFA Champions League) - Starts 01:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_esp_rance_st_vs_petro_de_luanda_upcoming_799242181.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Espérance ST vs Petro de Luanda (UEFA Champions League) - Starts 01:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/esp_rance_st_vs_petro_de_luanda_upcoming_968107712.m3u8
-#EXTINF:-1 tvg-name="Bayern Munich vs Werder Bremen (Bundesliga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_bayern_munich_vs_werder_bremen_upcoming_302564429.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Bayern Munich vs Werder Bremen (Bundesliga) - Starts 01:30 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/esp_rance_st_vs_petro_de_luanda_upcoming_799242181.m3u8
+#EXTINF:-1 tvg-name="Bayern Munich vs Werder Bremen (Bundesliga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_bayern_munich_vs_werder_bremen_upcoming_687782184.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Bayern Munich vs Werder Bremen (Bundesliga) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/bayern_munich_vs_werder_bremen_upcoming_302564429.m3u8
-#EXTINF:-1 tvg-name="Lecce vs Inter Milan (Serie A) - Starts 01:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lecce_vs_inter_milan_upcoming_590060166.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Lecce vs Inter Milan (Serie A) - Starts 01:45 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/bayern_munich_vs_werder_bremen_upcoming_687782184.m3u8
+#EXTINF:-1 tvg-name="Lecce vs Inter Milan (Serie A) - Starts 01:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lecce_vs_inter_milan_upcoming_972213368.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Lecce vs Inter Milan (Serie A) - Starts 01:45 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/lecce_vs_inter_milan_upcoming_590060166.m3u8
-#EXTINF:-1 tvg-name="West Bromwich Albion vs Sheffield United (English Championship) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_west_bromwich_albion_vs_sheffield_united_upcoming_840714707.png" group-title="FOOTBALL||🔜UPCOMING EVENT", West Bromwich Albion vs Sheffield United (English Championship) - Starts 02:00 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/lecce_vs_inter_milan_upcoming_972213368.m3u8
+#EXTINF:-1 tvg-name="West Bromwich Albion vs Sheffield United (English Championship) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_west_bromwich_albion_vs_sheffield_united_upcoming_818257864.png" group-title="FOOTBALL||🔜UPCOMING EVENT", West Bromwich Albion vs Sheffield United (English Championship) - Starts 02:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/west_bromwich_albion_vs_sheffield_united_upcoming_840714707.m3u8
-#EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_live_140567531.png" group-title="CRICKET||🔴LIVE NOW", New Zealand Women vs Bangladesh Women
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/west_bromwich_albion_vs_sheffield_united_upcoming_818257864.m3u8
+#EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_live_492328674.png" group-title="CRICKET||🔴LIVE NOW", New Zealand Women vs Bangladesh Women
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports3.m3u8
-#EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming_831121559.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST
+#EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming_156595112.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/australia_vs_new_zealand_upcoming_831121559.m3u8
-#EXTINF:-1 tvg-name="South Africa vs England (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_upcoming_383252817.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs England (Test Match Cricket) - Starts 13:30 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/australia_vs_new_zealand_upcoming_156595112.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_upcoming_271895255.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs England (Test Match Cricket) - Starts 13:30 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_vs_england_upcoming_383252817.m3u8
-#EXTINF:-1 tvg-name="TBC vs TBC (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_tbc_vs_tbc_upcoming_386471204.png" group-title="CRICKET||🔜UPCOMING EVENT", TBC vs TBC (International League T20) - Starts 20:00 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_vs_england_upcoming_271895255.m3u8
+#EXTINF:-1 tvg-name="TBC vs TBC (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_tbc_vs_tbc_upcoming_719018925.png" group-title="CRICKET||🔜UPCOMING EVENT", TBC vs TBC (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/tbc_vs_tbc_upcoming_386471204.m3u8
-#EXTINF:-1 tvg-name="TBA vs TBA (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_tba_vs_tba_upcoming_845321782.png" group-title="CRICKET||🔜UPCOMING EVENT", TBA vs TBA (International League T20) - Starts 20:00 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/tbc_vs_tbc_upcoming_719018925.m3u8
+#EXTINF:-1 tvg-name="TBA vs TBA (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_tba_vs_tba_upcoming_249630006.png" group-title="CRICKET||🔜UPCOMING EVENT", TBA vs TBA (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/tba_vs_tba_upcoming_845321782.m3u8
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/tba_vs_tba_upcoming_249630006.m3u8
