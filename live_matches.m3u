@@ -1,23 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Fleetwood Town vs Everton (Carabao Cup) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fleetwood_town_vs_everton_upcoming_993147162.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Fleetwood Town vs Everton (Carabao Cup) - Starts 02:00 BST
+#EXTINF:-1 tvg-name="Fleetwood Town vs Everton (Carabao Cup) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fleetwood_town_vs_everton_upcoming_127426151.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Fleetwood Town vs Everton (Carabao Cup) - Starts 02:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/fleetwood_town_vs_everton_upcoming_993147162.m3u8
-#EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_live_390760400.png" group-title="CRICKET||🔴LIVE NOW", Australia vs New Zealand
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
-#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_live_400751670.png" group-title="CRICKET||🔴LIVE NOW", South Africa vs England
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/fleetwood_town_vs_everton_upcoming_127426151.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_live_553511486.png" group-title="CRICKET||🔴LIVE NOW", South Africa vs England
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportscricket.m3u8
-#EXTINF:-1 tvg-name="TBC vs TBC (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_tbc_vs_tbc_upcoming_737905764.png" group-title="CRICKET||🔜UPCOMING EVENT", TBC vs TBC (International League T20) - Starts 20:00 BST
+#EXTINF:-1 tvg-name="TBC vs TBC (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_tbc_vs_tbc_upcoming_139154235.png" group-title="CRICKET||🔜UPCOMING EVENT", TBC vs TBC (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/tbc_vs_tbc_upcoming_737905764.m3u8
-#EXTINF:-1 tvg-name="MI Emirates vs Dubai Capitals (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_mi_emirates_vs_dubai_capitals_upcoming_496350446.png" group-title="CRICKET||🔜UPCOMING EVENT", MI Emirates vs Dubai Capitals (International League T20) - Starts 20:00 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/tbc_vs_tbc_upcoming_139154235.m3u8
+#EXTINF:-1 tvg-name="MI Emirates vs Dubai Capitals (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_mi_emirates_vs_dubai_capitals_upcoming_906587064.png" group-title="CRICKET||🔜UPCOMING EVENT", MI Emirates vs Dubai Capitals (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/mi_emirates_vs_dubai_capitals_upcoming_496350446.m3u8
-#EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women (One Day International) - Starts 03:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_upcoming_676219396.png" group-title="CRICKET||🔜UPCOMING EVENT", New Zealand Women vs Bangladesh Women (One Day International) - Starts 03:30 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/mi_emirates_vs_dubai_capitals_upcoming_906587064.m3u8
+#EXTINF:-1 tvg-name="New Zealand Women vs Bangladesh Women (One Day International) - Starts 03:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_women_vs_bangladesh_women_upcoming_629519007.png" group-title="CRICKET||🔜UPCOMING EVENT", New Zealand Women vs Bangladesh Women (One Day International) - Starts 03:30 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/new_zealand_women_vs_bangladesh_women_upcoming_676219396.m3u8
-#EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming_441890399.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/new_zealand_women_vs_bangladesh_women_upcoming_629519007.m3u8
+#EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming_741105611.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/australia_vs_new_zealand_upcoming_441890399.m3u8
-#EXTINF:-1 tvg-name="South Africa vs England (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_upcoming_701519206.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs England (Test Match Cricket) - Starts 13:30 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/australia_vs_new_zealand_upcoming_741105611.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_upcoming_556997263.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs England (Test Match Cricket) - Starts 13:30 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_vs_england_upcoming_701519206.m3u8
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_vs_england_upcoming_556997263.m3u8
