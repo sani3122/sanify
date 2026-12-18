@@ -1,30 +1,32 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Frosinone vs Lazio (Serie A) - Starts 23:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_frosinone_vs_lazio_upcoming_377101637.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Frosinone vs Lazio (Serie A) - Starts 23:30 BST
+#EXTINF:-1 tvg-name="Frosinone vs Lazio (Serie A) - Starts 23:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_frosinone_vs_lazio_upcoming_642400171.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Frosinone vs Lazio (Serie A) - Starts 23:30 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/frosinone_vs_lazio_upcoming_377101637.m3u8
-#EXTINF:-1 tvg-name="Bayern Munich vs Werder Bremen (Bundesliga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_bayern_munich_vs_werder_bremen_upcoming_826643888.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Bayern Munich vs Werder Bremen (Bundesliga) - Starts 01:30 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/frosinone_vs_lazio_upcoming_642400171.m3u8
+#EXTINF:-1 tvg-name="Bayern Munich vs Werder Bremen (Bundesliga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_bayern_munich_vs_werder_bremen_upcoming_234689520.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Bayern Munich vs Werder Bremen (Bundesliga) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/bayern_munich_vs_werder_bremen_upcoming_826643888.m3u8
-#EXTINF:-1 tvg-name="Lecce vs Inter Milan (Serie A) - Starts 01:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lecce_vs_inter_milan_upcoming_947967603.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Lecce vs Inter Milan (Serie A) - Starts 01:45 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/bayern_munich_vs_werder_bremen_upcoming_234689520.m3u8
+#EXTINF:-1 tvg-name="Lecce vs Inter Milan (Serie A) - Starts 01:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_lecce_vs_inter_milan_upcoming_189560271.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Lecce vs Inter Milan (Serie A) - Starts 01:45 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/lecce_vs_inter_milan_upcoming_947967603.m3u8
-#EXTINF:-1 tvg-name="West Bromwich Albion vs Sheffield United (English Championship) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_west_bromwich_albion_vs_sheffield_united_upcoming_804541305.png" group-title="FOOTBALL||🔜UPCOMING EVENT", West Bromwich Albion vs Sheffield United (English Championship) - Starts 02:00 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/lecce_vs_inter_milan_upcoming_189560271.m3u8
+#EXTINF:-1 tvg-name="West Bromwich Albion vs Sheffield United (English Championship) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_west_bromwich_albion_vs_sheffield_united_upcoming_832840438.png" group-title="FOOTBALL||🔜UPCOMING EVENT", West Bromwich Albion vs Sheffield United (English Championship) - Starts 02:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/west_bromwich_albion_vs_sheffield_united_upcoming_804541305.m3u8
-#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_live_434031368.png" group-title="CRICKET||🔴LIVE NOW", South Africa vs England
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/west_bromwich_albion_vs_sheffield_united_upcoming_832840438.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_live_278704220.png" group-title="CRICKET||🔴LIVE NOW", South Africa vs England
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportscricket.m3u8
-#EXTINF:-1 tvg-name="Melbourne Stars vs Adelaide Strikers (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_melbourne_stars_vs_adelaide_strikers_upcoming_783382922.png" group-title="CRICKET||🔜UPCOMING EVENT", Melbourne Stars vs Adelaide Strikers (Big Bash League) - Starts 13:45 BST
+#EXTINF:-1 tvg-name="Melbourne Stars vs Adelaide Strikers" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_melbourne_stars_vs_adelaide_strikers_live_903404254.png" group-title="CRICKET||🔴LIVE NOW", Melbourne Stars vs Adelaide Strikers
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportsplus.m3u8
+#EXTINF:-1 tvg-name="TBC vs TBC (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_tbc_vs_tbc_upcoming_671990687.png" group-title="CRICKET||🔜UPCOMING EVENT", TBC vs TBC (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/melbourne_stars_vs_adelaide_strikers_upcoming_783382922.m3u8
-#EXTINF:-1 tvg-name="TBC vs TBC (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_tbc_vs_tbc_upcoming_211518993.png" group-title="CRICKET||🔜UPCOMING EVENT", TBC vs TBC (International League T20) - Starts 20:00 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/tbc_vs_tbc_upcoming_671990687.m3u8
+#EXTINF:-1 tvg-name="Gulf Giants vs Dubai Capitals (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_gulf_giants_vs_dubai_capitals_upcoming_204351501.png" group-title="CRICKET||🔜UPCOMING EVENT", Gulf Giants vs Dubai Capitals (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/tbc_vs_tbc_upcoming_211518993.m3u8
-#EXTINF:-1 tvg-name="Gulf Giants vs Dubai Capitals (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_gulf_giants_vs_dubai_capitals_upcoming_907092119.png" group-title="CRICKET||🔜UPCOMING EVENT", Gulf Giants vs Dubai Capitals (International League T20) - Starts 20:00 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/gulf_giants_vs_dubai_capitals_upcoming_204351501.m3u8
+#EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming_482996779.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/gulf_giants_vs_dubai_capitals_upcoming_907092119.m3u8
-#EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming_844129330.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/australia_vs_new_zealand_upcoming_482996779.m3u8
+#EXTINF:-1 tvg-name="South Africa vs England (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_upcoming_117217899.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs England (Test Match Cricket) - Starts 13:30 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/australia_vs_new_zealand_upcoming_844129330.m3u8
-#EXTINF:-1 tvg-name="South Africa vs England (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_upcoming_700713179.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs England (Test Match Cricket) - Starts 13:30 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_vs_england_upcoming_117217899.m3u8
+#EXTINF:-1 tvg-name="Sydney Thunder vs Sydney Sixers (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sydney_thunder_vs_sydney_sixers_upcoming_491598214.png" group-title="CRICKET||🔜UPCOMING EVENT", Sydney Thunder vs Sydney Sixers (Big Bash League) - Starts 13:45 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_vs_england_upcoming_700713179.m3u8
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/sydney_thunder_vs_sydney_sixers_upcoming_491598214.m3u8
