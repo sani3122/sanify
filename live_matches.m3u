@@ -25,12 +25,12 @@ https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubuserco
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
 #EXTINF:-1 tvg-name="Arsenal vs Manchester United - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_manchester_united_live_12_20_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Arsenal vs Manchester United - Stream 2
 https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Alavés vs Elche (La Liga) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_alav_s_vs_elche_upcoming_12_20_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Alavés vs Elche (La Liga) - Starts 23:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/alav_s_vs_elche_upcoming_12_20_2026.m3u8
 #EXTINF:-1 tvg-name="Getafe vs Levante (La Liga) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_getafe_vs_levante_upcoming_12_20_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Getafe vs Levante (La Liga) - Starts 23:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/getafe_vs_levante_upcoming_12_20_2026.m3u8
+#EXTINF:-1 tvg-name="Alavés vs Elche (La Liga) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_alav_s_vs_elche_upcoming_12_20_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Alavés vs Elche (La Liga) - Starts 23:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/alav_s_vs_elche_upcoming_12_20_2026.m3u8
 #EXTINF:-1 tvg-name="Atalanta vs Napoli (Serie A) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_atalanta_vs_napoli_upcoming_12_20_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Atalanta vs Napoli (Serie A) - Starts 01:15 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/atalanta_vs_napoli_upcoming_12_20_2026.m3u8
