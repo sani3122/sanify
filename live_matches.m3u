@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Brighton vs Ipswich Town - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_brighton_vs_ipswich_town_live_12_20_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Brighton vs Ipswich Town - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
-#EXTINF:-1 tvg-name="Brighton vs Ipswich Town - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_brighton_vs_ipswich_town_live_12_20_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Brighton vs Ipswich Town - Stream 2
-https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Nottingham Forest vs Everton - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_nottingham_forest_vs_everton_live_12_20_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Nottingham Forest vs Everton - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
-#EXTINF:-1 tvg-name="Nottingham Forest vs Everton - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_nottingham_forest_vs_everton_live_12_20_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Nottingham Forest vs Everton - Stream 2
-https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-name="Celta Vigo vs Atletico Madrid - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_celta_vigo_vs_atletico_madrid_live_12_20_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Celta Vigo vs Atletico Madrid - Stream 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
