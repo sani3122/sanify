@@ -21,9 +21,10 @@ https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubuserco
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 #EXTINF:-1 tvg-name="Celta Vigo vs Atletico Madrid - Stream 4" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_celta_vigo_vs_atletico_madrid_live_12_20_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Celta Vigo vs Atletico Madrid - Stream 4
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos1.m3u8
-#EXTINF:-1 tvg-name="Arsenal vs Manchester United (Premier League) - Starts 22:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_manchester_united_upcoming_12_20_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Arsenal vs Manchester United (Premier League) - Starts 22:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/arsenal_vs_manchester_united_upcoming_12_20_2026.m3u8
+#EXTINF:-1 tvg-name="Arsenal vs Manchester United - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_manchester_united_live_12_20_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Arsenal vs Manchester United - Stream 1
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
+#EXTINF:-1 tvg-name="Arsenal vs Manchester United - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_manchester_united_live_12_20_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Arsenal vs Manchester United - Stream 2
+https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-name="Alavés vs Elche (La Liga) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_alav_s_vs_elche_upcoming_12_20_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Alavés vs Elche (La Liga) - Starts 23:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/alav_s_vs_elche_upcoming_12_20_2026.m3u8
