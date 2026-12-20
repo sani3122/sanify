@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Arsenal vs Manchester United - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_manchester_united_live_12_21_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Arsenal vs Manchester United - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
-#EXTINF:-1 tvg-name="Arsenal vs Manchester United - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_manchester_united_live_12_21_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Arsenal vs Manchester United - Stream 2
-https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-name="Getafe vs Levante" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_getafe_vs_levante_live_12_21_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Getafe vs Levante
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
 #EXTINF:-1 tvg-name="Alavés vs Elche - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_alav_s_vs_elche_live_12_21_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Alavés vs Elche - Stream 1
