@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Al Ittihad vs Al Shabab (Saudi Pro League) - Starts 22:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_ittihad_vs_al_shabab_upcoming_12_21_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Ittihad vs Al Shabab (Saudi Pro League) - Starts 22:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/al_ittihad_vs_al_shabab_upcoming_12_21_2026.m3u8
 #EXTINF:-1 tvg-name="Chelsea vs Aston Villa (Premier League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_chelsea_vs_aston_villa_upcoming_12_21_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Chelsea vs Aston Villa (Premier League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/chelsea_vs_aston_villa_upcoming_12_21_2026.m3u8
