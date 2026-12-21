@@ -11,9 +11,8 @@ https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubuserco
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fstarsports2.m3u8
 #EXTINF:-1 tvg-name="New Zealand vs Bangladesh - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_new_zealand_vs_bangladesh_live_12_21_2026.png" group-title="CRICKET||🔴LIVE NOW", New Zealand vs Bangladesh - Stream 2
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fstarsports1.m3u8
-#EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming_12_21_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 06:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/australia_vs_new_zealand_upcoming_12_21_2026.m3u8
+#EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_live_12_21_2026.png" group-title="CRICKET||🔴LIVE NOW", Australia vs New Zealand
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
 #EXTINF:-1 tvg-name="South Africa vs England (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_upcoming_12_21_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs England (Test Match Cricket) - Starts 13:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_vs_england_upcoming_12_21_2026.m3u8
