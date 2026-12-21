@@ -1,9 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Al Ittihad vs Al Shabab" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_ittihad_vs_al_shabab_live_12_22_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Al Ittihad vs Al Shabab
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3de028eafb3b2caffec03be1c1c818b3:8fbdd8a9ae6748696bb13e547bb093fc
-https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/dsa3hwuhd1/out/v1/631b48c8d9ea437e8309d1a4b55acef5/cenc.mpd
 #EXTINF:-1 tvg-name="Chelsea vs Aston Villa - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_chelsea_vs_aston_villa_live_12_22_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Chelsea vs Aston Villa - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
 #EXTINF:-1 tvg-name="Chelsea vs Aston Villa - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_chelsea_vs_aston_villa_live_12_22_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Chelsea vs Aston Villa - Stream 2
