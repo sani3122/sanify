@@ -1,22 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Chelsea vs Aston Villa - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_chelsea_vs_aston_villa_live_12_22_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Chelsea vs Aston Villa - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
-#EXTINF:-1 tvg-name="Chelsea vs Aston Villa - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_chelsea_vs_aston_villa_live_12_22_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Chelsea vs Aston Villa - Stream 2
-https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Athletic Bilbao vs Real Betis - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_athletic_bilbao_vs_real_betis_live_12_22_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Athletic Bilbao vs Real Betis - Stream 1
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-name="Athletic Bilbao vs Real Betis - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_athletic_bilbao_vs_real_betis_live_12_22_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Athletic Bilbao vs Real Betis - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
-#EXTINF:-1 tvg-name="Athletic Bilbao vs Real Betis - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_athletic_bilbao_vs_real_betis_live_12_22_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Athletic Bilbao vs Real Betis - Stream 3
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-name="Athletic Bilbao vs Real Betis - Stream 4" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_athletic_bilbao_vs_real_betis_live_12_22_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Athletic Bilbao vs Real Betis - Stream 4
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos3.m3u8
 #EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sydney_sixers_vs_melbourne_renegades_upcoming_12_22_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Sydney Sixers vs Melbourne Renegades (Big Bash League) - Starts 13:45 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/sydney_sixers_vs_melbourne_renegades_upcoming_12_22_2026.m3u8
