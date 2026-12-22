@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sydney_sixers_vs_melbourne_renegades_live_12_22_2026.png" group-title="CRICKET||🔴LIVE NOW", Sydney Sixers vs Melbourne Renegades - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportscricket.m3u8
-#EXTINF:-1 tvg-name="Sydney Sixers vs Melbourne Renegades - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sydney_sixers_vs_melbourne_renegades_live_12_22_2026.png" group-title="CRICKET||🔴LIVE NOW", Sydney Sixers vs Melbourne Renegades - Stream 2
-https://channel.mdshahinurislammdsaifulislam1.workers.dev/eurosport.m3u8
 #EXTINF:-1 tvg-name="South Africa Women vs India Women - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_live_12_22_2026.png" group-title="CRICKET||🔴LIVE NOW", South Africa Women vs India Women - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportscricket.m3u8
 #EXTINF:-1 tvg-name="South Africa Women vs India Women - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_live_12_22_2026.png" group-title="CRICKET||🔴LIVE NOW", South Africa Women vs India Women - Stream 2
