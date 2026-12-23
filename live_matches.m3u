@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Al Ahli vs Al Nassr" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_ahli_vs_al_nassr_live_12_23_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Al Ahli vs Al Nassr
+#EXTINF:-1 tvg-name="Al Ahli vs Al Nassr" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_ahli_vs_al_nassr_live_12_24_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Al Ahli vs Al Nassr
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbandsportsbr.m3u8
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_melbourne_renegades_vs_hobart_hurricanes_upcoming_12_23_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Melbourne Renegades vs Hobart Hurricanes (Big Bash League) - Starts 13:45 BST
+#EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_melbourne_renegades_vs_hobart_hurricanes_upcoming_12_24_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Melbourne Renegades vs Hobart Hurricanes (Big Bash League) - Starts 13:45 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/melbourne_renegades_vs_hobart_hurricanes_upcoming_12_23_2026.m3u8
-#EXTINF:-1 tvg-name="India vs Sri Lanka (Twenty20 International) - Starts 19:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_india_vs_sri_lanka_upcoming_12_23_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", India vs Sri Lanka (Twenty20 International) - Starts 19:00 BST
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/melbourne_renegades_vs_hobart_hurricanes_upcoming_12_24_2026.m3u8
+#EXTINF:-1 tvg-name="India vs Sri Lanka (Twenty20 International) - Starts 19:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_india_vs_sri_lanka_upcoming_12_24_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", India vs Sri Lanka (Twenty20 International) - Starts 19:00 BST
 #EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/india_vs_sri_lanka_upcoming_12_23_2026.m3u8
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/india_vs_sri_lanka_upcoming_12_24_2026.m3u8
