@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Al Ahli vs Al Nassr (Saudi Super Cup) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_ahli_vs_al_nassr_upcoming_12_23_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Ahli vs Al Nassr (Saudi Super Cup) - Starts 21:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/al_ahli_vs_al_nassr_upcoming_12_23_2026.m3u8
 #EXTINF:-1 tvg-name="Melbourne Renegades vs Hobart Hurricanes (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_melbourne_renegades_vs_hobart_hurricanes_upcoming_12_23_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Melbourne Renegades vs Hobart Hurricanes (Big Bash League) - Starts 13:45 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/melbourne_renegades_vs_hobart_hurricanes_upcoming_12_23_2026.m3u8
