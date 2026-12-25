@@ -8,3 +8,6 @@ https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_l
 #EXTINF:-1 tvg-name="South Africa vs England (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_upcoming_12_26_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs England (Test Match Cricket) - Starts 13:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_vs_england_upcoming_12_26_2026.m3u8
+#EXTINF:-1 tvg-name="Perth Scorchers vs Melbourne Stars (Big Bash League) - Starts 15:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_perth_scorchers_vs_melbourne_stars_upcoming_12_26_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Perth Scorchers vs Melbourne Stars (Big Bash League) - Starts 15:45 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/perth_scorchers_vs_melbourne_stars_upcoming_12_26_2026.m3u8
