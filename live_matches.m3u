@@ -5,11 +5,6 @@ https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_l
 #EXTINF:-1 tvg-name="Sheffield United vs Middlesbrough (English Championship) - Starts 18:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_sheffield_united_vs_middlesbrough_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Sheffield United vs Middlesbrough (English Championship) - Starts 18:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/sheffield_united_vs_middlesbrough_upcoming_12_26_2026.m3u8
-#EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_live_12_26_2026.png" group-title="CRICKET||🔴LIVE NOW", Australia vs New Zealand
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://netskrt.live.pv-cdn.net/OTTB/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 #EXTINF:-1 tvg-name="Sydney Sixers vs Brisbane Heat (Big Bash League) - Starts 12:35 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sydney_sixers_vs_brisbane_heat_upcoming_12_26_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Sydney Sixers vs Brisbane Heat (Big Bash League) - Starts 12:35 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/sydney_sixers_vs_brisbane_heat_upcoming_12_26_2026.m3u8
