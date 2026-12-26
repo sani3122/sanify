@@ -19,15 +19,24 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
 #EXTINF:-1 tvg-name="Sheffield United vs Middlesbrough - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_sheffield_united_vs_middlesbrough_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Sheffield United vs Middlesbrough - Stream 3
 https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Ipswich Town vs Brentford (Premier League) - Starts 20:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ipswich_town_vs_brentford_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Ipswich Town vs Brentford (Premier League) - Starts 20:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/ipswich_town_vs_brentford_upcoming_12_26_2026.m3u8
-#EXTINF:-1 tvg-name="Tottenham Hotspur vs Bournemouth (Premier League) - Starts 20:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_tottenham_hotspur_vs_bournemouth_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Tottenham Hotspur vs Bournemouth (Premier League) - Starts 20:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/tottenham_hotspur_vs_bournemouth_upcoming_12_26_2026.m3u8
-#EXTINF:-1 tvg-name="Fulham vs Brighton (Premier League) - Starts 20:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fulham_vs_brighton_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Fulham vs Brighton (Premier League) - Starts 20:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/fulham_vs_brighton_upcoming_12_26_2026.m3u8
+#EXTINF:-1 tvg-name="Ipswich Town vs Brentford - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ipswich_town_vs_brentford_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Ipswich Town vs Brentford - Stream 1
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
+#EXTINF:-1 tvg-name="Ipswich Town vs Brentford - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ipswich_town_vs_brentford_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Ipswich Town vs Brentford - Stream 2
+https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-name="Ipswich Town vs Brentford - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ipswich_town_vs_brentford_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Ipswich Town vs Brentford - Stream 3
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fhubp3.m3u8
+#EXTINF:-1 tvg-name="Tottenham Hotspur vs Bournemouth - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_tottenham_hotspur_vs_bournemouth_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Tottenham Hotspur vs Bournemouth - Stream 1
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
+#EXTINF:-1 tvg-name="Tottenham Hotspur vs Bournemouth - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_tottenham_hotspur_vs_bournemouth_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Tottenham Hotspur vs Bournemouth - Stream 2
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fhubp1.m3u8
+#EXTINF:-1 tvg-name="Tottenham Hotspur vs Bournemouth - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_tottenham_hotspur_vs_bournemouth_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Tottenham Hotspur vs Bournemouth - Stream 3
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fhubp5.m3u8
+#EXTINF:-1 tvg-name="Fulham vs Brighton - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fulham_vs_brighton_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Fulham vs Brighton - Stream 1
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
+#EXTINF:-1 tvg-name="Fulham vs Brighton - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fulham_vs_brighton_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Fulham vs Brighton - Stream 2
+https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-name="Fulham vs Brighton - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fulham_vs_brighton_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Fulham vs Brighton - Stream 3
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fhubp2.m3u8
 #EXTINF:-1 tvg-name="Hull City vs Liverpool (Premier League) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_hull_city_vs_liverpool_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Hull City vs Liverpool (Premier League) - Starts 23:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/hull_city_vs_liverpool_upcoming_12_26_2026.m3u8
