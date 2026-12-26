@@ -17,9 +17,12 @@ https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubuserco
 https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-name="Fulham vs Brighton - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fulham_vs_brighton_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Fulham vs Brighton - Stream 3
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fhubp2.m3u8
-#EXTINF:-1 tvg-name="Hull City vs Liverpool (Premier League) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_hull_city_vs_liverpool_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Hull City vs Liverpool (Premier League) - Starts 23:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/hull_city_vs_liverpool_upcoming_12_26_2026.m3u8
+#EXTINF:-1 tvg-name="Hull City vs Liverpool - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_hull_city_vs_liverpool_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Hull City vs Liverpool - Stream 1
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
+#EXTINF:-1 tvg-name="Hull City vs Liverpool - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_hull_city_vs_liverpool_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Hull City vs Liverpool - Stream 2
+https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-name="Hull City vs Liverpool - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_hull_city_vs_liverpool_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Hull City vs Liverpool - Stream 3
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fhubp1.m3u8
 #EXTINF:-1 tvg-name="Newcastle United vs Manchester City (Premier League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_newcastle_united_vs_manchester_city_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Newcastle United vs Manchester City (Premier League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/newcastle_united_vs_manchester_city_upcoming_12_26_2026.m3u8
