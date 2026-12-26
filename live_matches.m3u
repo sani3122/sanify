@@ -1,10 +1,24 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Aston Villa vs Leeds United (Premier League) - Starts 18:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aston_villa_vs_leeds_united_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Aston Villa vs Leeds United (Premier League) - Starts 18:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/aston_villa_vs_leeds_united_upcoming_12_26_2026.m3u8
-#EXTINF:-1 tvg-name="Sheffield United vs Middlesbrough (English Championship) - Starts 18:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_sheffield_united_vs_middlesbrough_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Sheffield United vs Middlesbrough (English Championship) - Starts 18:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/sheffield_united_vs_middlesbrough_upcoming_12_26_2026.m3u8
+#EXTINF:-1 tvg-name="Aston Villa vs Leeds United - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aston_villa_vs_leeds_united_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Aston Villa vs Leeds United - Stream 1
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
+#EXTINF:-1 tvg-name="Aston Villa vs Leeds United - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aston_villa_vs_leeds_united_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Aston Villa vs Leeds United - Stream 2
+https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-name="Aston Villa vs Leeds United - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aston_villa_vs_leeds_united_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Aston Villa vs Leeds United - Stream 3
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fhubp1.m3u8
+#EXTINF:-1 tvg-name="Aston Villa vs Leeds United - Stream 4" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aston_villa_vs_leeds_united_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Aston Villa vs Leeds United - Stream 4
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://netskrt.live.pv-cdn.net/OTTB/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#EXTINF:-1 tvg-name="Sheffield United vs Middlesbrough - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_sheffield_united_vs_middlesbrough_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Sheffield United vs Middlesbrough - Stream 1
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+#EXTINF:-1 tvg-name="Sheffield United vs Middlesbrough - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_sheffield_united_vs_middlesbrough_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Sheffield United vs Middlesbrough - Stream 2
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
+#EXTINF:-1 tvg-name="Sheffield United vs Middlesbrough - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_sheffield_united_vs_middlesbrough_live_12_26_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Sheffield United vs Middlesbrough - Stream 3
+https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-name="Ipswich Town vs Brentford (Premier League) - Starts 20:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ipswich_town_vs_brentford_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Ipswich Town vs Brentford (Premier League) - Starts 20:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/ipswich_town_vs_brentford_upcoming_12_26_2026.m3u8
