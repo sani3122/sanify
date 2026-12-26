@@ -23,12 +23,15 @@ https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_l
 #EXTINF:-1 tvg-name="Newcastle United vs Manchester City (Premier League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_newcastle_united_vs_manchester_city_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Newcastle United vs Manchester City (Premier League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/newcastle_united_vs_manchester_city_upcoming_12_26_2026.m3u8
-#EXTINF:-1 tvg-name="South Africa Women vs India Women (Women's T20) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_upcoming_12_26_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa Women vs India Women (Women's T20) - Starts 21:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_women_vs_india_women_upcoming_12_26_2026.m3u8
-#EXTINF:-1 tvg-name="South Africa vs India (Women's T20 International) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_india_upcoming_12_26_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs India (Women's T20 International) - Starts 21:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_vs_india_upcoming_12_26_2026.m3u8
+#EXTINF:-1 tvg-name="South Africa Women vs India Women - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_live_12_26_2026.png" group-title="CRICKET||🔴LIVE NOW", South Africa Women vs India Women - Stream 1
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportscricket.m3u8
+#EXTINF:-1 tvg-name="South Africa Women vs India Women - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_live_12_26_2026.png" group-title="CRICKET||🔴LIVE NOW", South Africa Women vs India Women - Stream 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+#EXTINF:-1 tvg-name="South Africa vs India" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_india_live_12_26_2026.png" group-title="CRICKET||🔴LIVE NOW", South Africa vs India
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fstarsports1.m3u8
 #EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 05:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming_12_26_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 05:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/australia_vs_new_zealand_upcoming_12_26_2026.m3u8
