@@ -14,6 +14,9 @@ https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_l
 #EXTINF:-1 tvg-name="Fulham vs Brighton (Premier League) - Starts 20:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fulham_vs_brighton_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Fulham vs Brighton (Premier League) - Starts 20:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/fulham_vs_brighton_upcoming_12_26_2026.m3u8
+#EXTINF:-1 tvg-name="Hull City vs Liverpool (Premier League) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_hull_city_vs_liverpool_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Hull City vs Liverpool (Premier League) - Starts 23:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/hull_city_vs_liverpool_upcoming_12_26_2026.m3u8
 #EXTINF:-1 tvg-name="Sydney Sixers vs Brisbane Heat (Big Bash League) - Starts 12:35 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sydney_sixers_vs_brisbane_heat_upcoming_12_26_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Sydney Sixers vs Brisbane Heat (Big Bash League) - Starts 12:35 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/sydney_sixers_vs_brisbane_heat_upcoming_12_26_2026.m3u8
