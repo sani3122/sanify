@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Aston Villa vs Leeds United (Premier League) - Starts 18:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aston_villa_vs_leeds_united_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Aston Villa vs Leeds United (Premier League) - Starts 18:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/aston_villa_vs_leeds_united_upcoming_12_26_2026.m3u8
+#EXTINF:-1 tvg-name="Sheffield United vs Middlesbrough (English Championship) - Starts 18:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_sheffield_united_vs_middlesbrough_upcoming_12_26_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Sheffield United vs Middlesbrough (English Championship) - Starts 18:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/sheffield_united_vs_middlesbrough_upcoming_12_26_2026.m3u8
 #EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_live_12_26_2026.png" group-title="CRICKET||🔴LIVE NOW", Australia vs New Zealand
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
