@@ -5,6 +5,9 @@ https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_l
 #EXTINF:-1 tvg-name="Al Nassr vs Al Wasl (UEFA Champions League) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_nassr_vs_al_wasl_upcoming_12_27_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Nassr vs Al Wasl (UEFA Champions League) - Starts 21:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/al_nassr_vs_al_wasl_upcoming_12_27_2026.m3u8
+#EXTINF:-1 tvg-name="Manchester United vs Nottingham Forest (Premier League) - Starts 22:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_manchester_united_vs_nottingham_forest_upcoming_12_27_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Manchester United vs Nottingham Forest (Premier League) - Starts 22:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/manchester_united_vs_nottingham_forest_upcoming_12_27_2026.m3u8
 #EXTINF:-1 tvg-name="South Africa vs England (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_upcoming_12_27_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs England (Test Match Cricket) - Starts 13:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_vs_england_upcoming_12_27_2026.m3u8
