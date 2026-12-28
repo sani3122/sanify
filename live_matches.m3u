@@ -1,1 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="South Africa vs England (Test Match Cricket) - Starts 13:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_vs_england_upcoming_12_28_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs England (Test Match Cricket) - Starts 13:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_vs_england_upcoming_12_28_2026.m3u8
+#EXTINF:-1 tvg-name="Brisbane Heat vs Adelaide Strikers (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_brisbane_heat_vs_adelaide_strikers_upcoming_12_28_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Brisbane Heat vs Adelaide Strikers (Big Bash League) - Starts 13:45 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/brisbane_heat_vs_adelaide_strikers_upcoming_12_28_2026.m3u8
