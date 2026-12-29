@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Everton vs Manchester City - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_everton_vs_manchester_city_live_12_30_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Everton vs Manchester City - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
-#EXTINF:-1 tvg-name="Everton vs Manchester City - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_everton_vs_manchester_city_live_12_30_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Everton vs Manchester City - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fhubp1.m3u8
-#EXTINF:-1 tvg-name="Everton vs Manchester City - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_everton_vs_manchester_city_live_12_30_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Everton vs Manchester City - Stream 3
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fhubp3.m3u8
 #EXTINF:-1 tvg-name="Australia vs New Zealand (Test Match Cricket) - Starts 05:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_upcoming_12_30_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Australia vs New Zealand (Test Match Cricket) - Starts 05:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/australia_vs_new_zealand_upcoming_12_30_2026.m3u8
