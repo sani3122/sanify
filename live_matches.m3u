@@ -5,6 +5,9 @@ https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_l
 #EXTINF:-1 tvg-name="Tottenham Hotspur vs Brighton (Premier League) - Starts 01:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_tottenham_hotspur_vs_brighton_upcoming_12_29_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Tottenham Hotspur vs Brighton (Premier League) - Starts 01:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/tottenham_hotspur_vs_brighton_upcoming_12_29_2026.m3u8
+#EXTINF:-1 tvg-name="Derby County vs Sheffield United (English Championship) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_derby_county_vs_sheffield_united_upcoming_12_29_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Derby County vs Sheffield United (English Championship) - Starts 01:15 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/derby_county_vs_sheffield_united_upcoming_12_29_2026.m3u8
 #EXTINF:-1 tvg-name="Australia vs New Zealand" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_australia_vs_new_zealand_live_12_29_2026.png" group-title="CRICKET||🔴LIVE NOW", Australia vs New Zealand
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
