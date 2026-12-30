@@ -21,8 +21,10 @@ https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_l
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
 #EXTINF:-1 tvg-name="Perth Scorchers vs Sydney" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_perth_scorchers_vs_sydney_live_12_30_2026.png" group-title="CRICKET||🔴LIVE NOW", Perth Scorchers vs Sydney
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportsplus.m3u8
-#EXTINF:-1 tvg-name="Perth Scorchers vs Sydney Thunder" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_perth_scorchers_vs_sydney_thunder_live_12_30_2026.png" group-title="CRICKET||🔴LIVE NOW", Perth Scorchers vs Sydney Thunder
+#EXTINF:-1 tvg-name="Perth Scorchers vs Sydney Thunder - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_perth_scorchers_vs_sydney_thunder_live_12_30_2026.png" group-title="CRICKET||🔴LIVE NOW", Perth Scorchers vs Sydney Thunder - Stream 1
 https://channel.mdshahinurislammdsaifulislam1.workers.dev/eurosport.m3u8
+#EXTINF:-1 tvg-name="Perth Scorchers vs Sydney Thunder - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_perth_scorchers_vs_sydney_thunder_live_12_30_2026.png" group-title="CRICKET||🔴LIVE NOW", Perth Scorchers vs Sydney Thunder - Stream 2
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fstarsports1.m3u8
 #EXTINF:-1 tvg-name="South Africa Women vs India Women (Women's T20) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_south_africa_women_vs_india_women_upcoming_12_30_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa Women vs India Women (Women's T20) - Starts 21:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/south_africa_women_vs_india_women_upcoming_12_30_2026.m3u8
