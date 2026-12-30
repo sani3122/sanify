@@ -1,16 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Aston Villa vs Liverpool - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aston_villa_vs_liverpool_live_12_31_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Aston Villa vs Liverpool - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
-#EXTINF:-1 tvg-name="Aston Villa vs Liverpool - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aston_villa_vs_liverpool_live_12_31_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Aston Villa vs Liverpool - Stream 2
-https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Aston Villa vs Liverpool - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_aston_villa_vs_liverpool_live_12_31_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Aston Villa vs Liverpool - Stream 3
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fhubp1.m3u8
-#EXTINF:-1 tvg-name="Ipswich Town vs Chelsea - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ipswich_town_vs_chelsea_live_12_31_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Ipswich Town vs Chelsea - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
-#EXTINF:-1 tvg-name="Ipswich Town vs Chelsea - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ipswich_town_vs_chelsea_live_12_31_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Ipswich Town vs Chelsea - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fhubp3.m3u8
-#EXTINF:-1 tvg-name="Ipswich Town vs Chelsea - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_ipswich_town_vs_chelsea_live_12_31_2026.png" group-title="FOOTBALL||🔴LIVE NOW", Ipswich Town vs Chelsea - Stream 3
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportsplus.m3u8
 #EXTINF:-1 tvg-name="Adelaide Strikers vs Melbourne Stars (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_adelaide_strikers_vs_melbourne_stars_upcoming_12_31_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Adelaide Strikers vs Melbourne Stars (Big Bash League) - Starts 13:45 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/adelaide_strikers_vs_melbourne_stars_upcoming_12_31_2026.m3u8
