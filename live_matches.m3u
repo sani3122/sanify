@@ -2,6 +2,7 @@
 #EXTINF:-1 tvg-name="Al Ittihad vs Al Taawoun (Saudi Pro League) - Starts 22:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_ittihad_vs_al_taawoun_upcoming_12_31_2026.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Ittihad vs Al Taawoun (Saudi Pro League) - Starts 22:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/al_ittihad_vs_al_taawoun_upcoming_12_31_2026.m3u8
-#EXTINF:-1 tvg-name="Adelaide Strikers vs Melbourne Stars (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_adelaide_strikers_vs_melbourne_stars_upcoming_12_31_2026.png" group-title="CRICKET||🔜UPCOMING EVENT", Adelaide Strikers vs Melbourne Stars (Big Bash League) - Starts 13:45 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/adelaide_strikers_vs_melbourne_stars_upcoming_12_31_2026.m3u8
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Melbourne Stars - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_adelaide_strikers_vs_melbourne_stars_live_12_31_2026.png" group-title="CRICKET||🔴LIVE NOW", Adelaide Strikers vs Melbourne Stars - Stream 1
+https://channel.mdshahinurislammdsaifulislam1.workers.dev/eurosport.m3u8
+#EXTINF:-1 tvg-name="Adelaide Strikers vs Melbourne Stars - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_adelaide_strikers_vs_melbourne_stars_live_12_31_2026.png" group-title="CRICKET||🔴LIVE NOW", Adelaide Strikers vs Melbourne Stars - Stream 2
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
