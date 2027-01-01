@@ -8,9 +8,7 @@ https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_l
 #EXTINF:-1 tvg-name="Leeds United vs Everton (Premier League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_leeds_united_vs_everton_upcoming_01_01_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Leeds United vs Everton (Premier League) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/leeds_united_vs_everton_upcoming_01_01_2027.m3u8
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Sydney Sixers - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_melbourne_renegades_vs_sydney_sixers_live_01_01_2027.png" group-title="CRICKET||🔴LIVE NOW", Melbourne Renegades vs Sydney Sixers - Stream 1
-https://channel.mdshahinurislammdsaifulislam1.workers.dev/eurosport.m3u8
-#EXTINF:-1 tvg-name="Melbourne Renegades vs Sydney Sixers - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_melbourne_renegades_vs_sydney_sixers_live_01_01_2027.png" group-title="CRICKET||🔴LIVE NOW", Melbourne Renegades vs Sydney Sixers - Stream 2
+#EXTINF:-1 tvg-name="Melbourne Renegades vs Sydney Sixers" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_melbourne_renegades_vs_sydney_sixers_live_01_01_2027.png" group-title="CRICKET||🔴LIVE NOW", Melbourne Renegades vs Sydney Sixers
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
 #EXTINF:-1 tvg-name="Brisbane Heat vs Hobart Hurricanes - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_brisbane_heat_vs_hobart_hurricanes_live_01_01_2027.png" group-title="CRICKET||🔴LIVE NOW", Brisbane Heat vs Hobart Hurricanes - Stream 1
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
