@@ -1,7 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Al Nassr vs Al Hilal (Saudi Pro League) - Starts 22:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_al_nassr_vs_al_hilal_upcoming_01_01_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Nassr vs Al Hilal (Saudi Pro League) - Starts 22:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/al_nassr_vs_al_hilal_upcoming_01_01_2027.m3u8
 #EXTINF:-1 tvg-name="Burnley vs Sheffield United (English Championship) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_burnley_vs_sheffield_united_upcoming_01_01_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Burnley vs Sheffield United (English Championship) - Starts 23:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/burnley_vs_sheffield_united_upcoming_01_01_2027.m3u8
