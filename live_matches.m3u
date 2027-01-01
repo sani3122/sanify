@@ -12,6 +12,7 @@ https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_l
 https://channel.mdshahinurislammdsaifulislam1.workers.dev/eurosport.m3u8
 #EXTINF:-1 tvg-name="Melbourne Renegades vs Sydney Sixers - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_melbourne_renegades_vs_sydney_sixers_live_01_01_2027.png" group-title="CRICKET||🔴LIVE NOW", Melbourne Renegades vs Sydney Sixers - Stream 2
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-#EXTINF:-1 tvg-name="Brisbane Heat vs Hobart Hurricanes (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_brisbane_heat_vs_hobart_hurricanes_upcoming_01_01_2027.png" group-title="CRICKET||🔜UPCOMING EVENT", Brisbane Heat vs Hobart Hurricanes (Big Bash League) - Starts 13:45 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/brisbane_heat_vs_hobart_hurricanes_upcoming_01_01_2027.m3u8
+#EXTINF:-1 tvg-name="Brisbane Heat vs Hobart Hurricanes - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_brisbane_heat_vs_hobart_hurricanes_live_01_01_2027.png" group-title="CRICKET||🔴LIVE NOW", Brisbane Heat vs Hobart Hurricanes - Stream 1
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+#EXTINF:-1 tvg-name="Brisbane Heat vs Hobart Hurricanes - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_brisbane_heat_vs_hobart_hurricanes_live_01_01_2027.png" group-title="CRICKET||🔴LIVE NOW", Brisbane Heat vs Hobart Hurricanes - Stream 2
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportsplus.m3u8
