@@ -6,6 +6,9 @@
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 #EXTINF:-1 tvg-name="Burnley vs Sheffield United - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_burnley_vs_sheffield_united_live_01_02_2027.png" group-title="FOOTBALL||🔴LIVE NOW", Burnley vs Sheffield United - Stream 2
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
-#EXTINF:-1 tvg-name="Leeds United vs Everton (Premier League) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_leeds_united_vs_everton_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Leeds United vs Everton (Premier League) - Starts 01:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/leeds_united_vs_everton_upcoming_01_02_2027.m3u8
+#EXTINF:-1 tvg-name="Leeds United vs Everton - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_leeds_united_vs_everton_live_01_02_2027.png" group-title="FOOTBALL||🔴LIVE NOW", Leeds United vs Everton - Stream 1
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
+#EXTINF:-1 tvg-name="Leeds United vs Everton - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_leeds_united_vs_everton_live_01_02_2027.png" group-title="FOOTBALL||🔴LIVE NOW", Leeds United vs Everton - Stream 2
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fhubp1.m3u8
+#EXTINF:-1 tvg-name="Leeds United vs Everton - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_leeds_united_vs_everton_live_01_02_2027.png" group-title="FOOTBALL||🔴LIVE NOW", Leeds United vs Everton - Stream 3
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=https
