@@ -32,6 +32,15 @@ https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_l
 #EXTINF:-1 tvg-name="Roma vs Frosinone (Serie A) - Starts 22:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_roma_vs_frosinone_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Roma vs Frosinone (Serie A) - Starts 22:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/roma_vs_frosinone_upcoming_01_02_2027.m3u8
+#EXTINF:-1 tvg-name="Bournemouth vs Aston Villa (Premier League) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_bournemouth_vs_aston_villa_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Bournemouth vs Aston Villa (Premier League) - Starts 23:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/bournemouth_vs_aston_villa_upcoming_01_02_2027.m3u8
+#EXTINF:-1 tvg-name="Real Sociedad vs Osasuna (La Liga) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_sociedad_vs_osasuna_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Real Sociedad vs Osasuna (La Liga) - Starts 23:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/real_sociedad_vs_osasuna_upcoming_01_02_2027.m3u8
+#EXTINF:-1 tvg-name="Real Valladolid vs Burgos (La Liga) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_real_valladolid_vs_burgos_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Real Valladolid vs Burgos (La Liga) - Starts 23:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/real_valladolid_vs_burgos_upcoming_01_02_2027.m3u8
 #EXTINF:-1 tvg-name="Sydney Thunder vs Perth Scorchers (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sydney_thunder_vs_perth_scorchers_upcoming_01_02_2027.png" group-title="CRICKET||🔜UPCOMING EVENT", Sydney Thunder vs Perth Scorchers (Big Bash League) - Starts 13:45 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/sydney_thunder_vs_perth_scorchers_upcoming_01_02_2027.m3u8
