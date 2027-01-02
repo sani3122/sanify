@@ -8,6 +8,18 @@ https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_l
 #EXTINF:-1 tvg-name="Fiorentina vs Lazio (Serie A) - Starts 19:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_fiorentina_vs_lazio_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Fiorentina vs Lazio (Serie A) - Starts 19:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/fiorentina_vs_lazio_upcoming_01_02_2027.m3u8
+#EXTINF:-1 tvg-name="Arsenal vs Ipswich Town (Premier League) - Starts 20:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_arsenal_vs_ipswich_town_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Arsenal vs Ipswich Town (Premier League) - Starts 20:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/arsenal_vs_ipswich_town_upcoming_01_02_2027.m3u8
+#EXTINF:-1 tvg-name="Brentford vs Crystal Palace (Premier League) - Starts 20:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_brentford_vs_crystal_palace_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Brentford vs Crystal Palace (Premier League) - Starts 20:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/brentford_vs_crystal_palace_upcoming_01_02_2027.m3u8
+#EXTINF:-1 tvg-name="Liverpool vs Coventry City (Premier League) - Starts 20:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_liverpool_vs_coventry_city_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Liverpool vs Coventry City (Premier League) - Starts 20:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/liverpool_vs_coventry_city_upcoming_01_02_2027.m3u8
+#EXTINF:-1 tvg-name="Nottingham Forest vs Fulham (Premier League) - Starts 20:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_nottingham_forest_vs_fulham_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Nottingham Forest vs Fulham (Premier League) - Starts 20:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/nottingham_forest_vs_fulham_upcoming_01_02_2027.m3u8
 #EXTINF:-1 tvg-name="Sydney Thunder vs Perth Scorchers (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sydney_thunder_vs_perth_scorchers_upcoming_01_02_2027.png" group-title="CRICKET||🔜UPCOMING EVENT", Sydney Thunder vs Perth Scorchers (Big Bash League) - Starts 13:45 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/sydney_thunder_vs_perth_scorchers_upcoming_01_02_2027.m3u8
