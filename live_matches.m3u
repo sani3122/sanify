@@ -44,6 +44,12 @@ https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_l
 #EXTINF:-1 tvg-name="Monza vs AC Milan (Serie A) - Starts 01:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_monza_vs_ac_milan_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Monza vs AC Milan (Serie A) - Starts 01:15 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/monza_vs_ac_milan_upcoming_01_02_2027.m3u8
+#EXTINF:-1 tvg-name="Espanyol vs Barcelona (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_espanyol_vs_barcelona_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Espanyol vs Barcelona (La Liga) - Starts 01:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/espanyol_vs_barcelona_upcoming_01_02_2027.m3u8
+#EXTINF:-1 tvg-name="Granada vs Almería (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/football_granada_vs_almer_a_upcoming_01_02_2027.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Granada vs Almería (La Liga) - Starts 01:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/granada_vs_almer_a_upcoming_01_02_2027.m3u8
 #EXTINF:-1 tvg-name="Sydney Thunder vs Perth Scorchers (Big Bash League) - Starts 13:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/sanify/main/generated_logos/cricket_sydney_thunder_vs_perth_scorchers_upcoming_01_02_2027.png" group-title="CRICKET||🔜UPCOMING EVENT", Sydney Thunder vs Perth Scorchers (Big Bash League) - Starts 13:45 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/sanify/refs/heads/main/raw_upcoming_links/sydney_thunder_vs_perth_scorchers_upcoming_01_02_2027.m3u8
